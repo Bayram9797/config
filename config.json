@@ -3,7 +3,7 @@
   "subscriptions": [
     {
       "id": "sub-1",
-      "url": "https://mifa.world/winter",
+      "url": "https://raw.githubusercontent.com/mmaksim9191/my-vpn-configs/refs/heads/main/configs/mobile-whitelist-1.txt",
       "enabled": true,
       "priority": 1
     }
