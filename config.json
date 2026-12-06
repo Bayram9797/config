@@ -3,7 +3,7 @@
   "subscriptions": [
     {
       "id": "sub-1",
-      "url": "https://raw.githubusercontent.com/mmaksim9191/my-vpn-configs/refs/heads/main/configs/mobile-whitelist-1.txt",
+      "url": "https://raw.githubusercontent.com/dangerden41k/vpn-checker/main/white",
       "enabled": true,
       "priority": 1
     }
