@@ -3,9 +3,27 @@
   "subscriptions": [
     {
       "id": "sub-1",
-      "url": "https://raw.githubusercontent.com/dangerden41k/vpn-checker/main/white",
+      "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
       "enabled": true,
       "priority": 1
+    },
+    {
+      "id": "sub-2",
+      "url": "https://warp-gen.cyb-portal.org/CP-035",
+      "enabled": true,
+      "priority": 2
+    },
+    {
+      "id": "sub-3",
+      "url": "https://raw.githubusercontent.com/dangerden41k/vpn-checker/main/white",
+      "enabled": true,
+      "priority": 3
+    },
+    {
+      "id": "sub-4",
+      "url": "https://pozor.bond/sub/fdxvhj7zoh",
+      "enabled": true,
+      "priority": 4
     }
   ]
 }
