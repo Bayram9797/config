@@ -8,20 +8,26 @@
       "priority": 1
     },
     {
-      "id": "sub-2",
+      "id": "cp35",
       "url": "https://warp-gen.cyb-portal.org/CP-035",
       "enabled": true,
       "priority": 2
     },
     {
-      "id": "sub-3",
+      "id": "v24",
       "url": "https://raw.githubusercontent.com/dangerden41k/vpn-checker/main/white",
       "enabled": true,
       "priority": 3
     },
     {
-      "id": "sub-4",
-      "url": "https://pozor.bond/sub/fdxvhj7zoh",
+      "id": "mwoi",
+      "url": "https://mwoi.verymad.net/s/MWsub-5014763624-a13fb673a7c6aee84c96d6da",
+      "enabled": true,
+      "priority": 4
+    },
+    {
+      "id": "v23",
+      "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/refs/heads/main/Real%20nova%20vpn",
       "enabled": true,
       "priority": 4
     }
