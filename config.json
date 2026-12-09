@@ -2,14 +2,14 @@
   "version": 1,
   "subscriptions": [
     {
-      "id": "sub-1",
+      "id": "vlessforu",
       "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
       "enabled": true,
       "priority": 1
     },
     {
-      "id": "cp35",
-      "url": "https://warp-gen.cyb-portal.org/CP-035",
+      "id": "v21",
+      "url": "https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl",
       "enabled": true,
       "priority": 2
     },
