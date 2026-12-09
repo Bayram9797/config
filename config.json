@@ -30,6 +30,12 @@
       "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/refs/heads/main/Real%20nova%20vpn",
       "enabled": true,
       "priority": 5
+    },
+    {
+      "id": "lexa1",
+      "url": "https://pozor.bond/sub/ry2627uz9cp7",
+      "enabled": true,
+      "priority": 6
     }
   ]
 }
