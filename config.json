@@ -2,40 +2,10 @@
   "version": 1,
   "subscriptions": [
     {
-      "id": "vlessforu",
-      "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
-      "enabled": true,
-      "priority": 1
-    },
-    {
       "id": "v21",
       "url": "https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl",
       "enabled": true,
-      "priority": 2
-    },
-    {
-      "id": "v24",
-      "url": "https://raw.githubusercontent.com/dangerden41k/vpn-checker/main/white",
-      "enabled": true,
-      "priority": 3
-    },
-    {
-      "id": "mwoi",
-      "url": "https://mwoi.verymad.net/s/MWsub-5014763624-a13fb673a7c6aee84c96d6da",
-      "enabled": true,
-      "priority": 4
-    },
-    {
-      "id": "v23",
-      "url": "https://raw.githubusercontent.com/novavpnfree/Nova-vpn/refs/heads/main/Real%20nova%20vpn",
-      "enabled": true,
-      "priority": 5
-    },
-    {
-      "id": "lexa1",
-      "url": "https://pozor.bond/sub/ry2627uz9cp7",
-      "enabled": true,
-      "priority": 6
+      "priority": 1
     }
   ]
 }
