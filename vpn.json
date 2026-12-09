@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T00:01:22+00:00",
- "count": 153,
+ "updated": "2026-12-09T11:06:35+00:00",
+ "count": 205,
  "stats": {
-  "links": 340,
-  "unique": 221,
-  "tcp_ok": 210,
-  "working": 153,
-  "duration_sec": 67
+  "links": 451,
+  "unique": 304,
+  "tcp_ok": 296,
+  "working": 205,
+  "duration_sec": 82
  },
  "servers": [
   {
@@ -14,441 +14,616 @@
    "link": "vless://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?type=grpc&security=reality&encryption=none&sni=portal-702s5.tokmods.top&fp=firefox&pbk=8UHyYzg96dLQ7FeVMOYICgvDDC9dt1ojy1suNG6L628&sid=f5172f89&serviceName=telemetry.v1.IngestService%2FStreamEvents&mode=gun#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 119
+   "latency": 52
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇦",
-   "link": "vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&security=tls&type=grpc&serviceName=v3-direct&mode=gun&sni=sync.2ml.bid&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇨🇦",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@91.193.19.164:44444?flow=xtls-rprx-vision&security=reality&sni=us01.stillgrid.net&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&sid=54e6b22bb76580ce#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 142
+   "latency": 129
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "link": "vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?fp=chrome&security=tls&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&type=grpc#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://8e28a23c-3fab-42a7-9929-bef6b44565e0@48.103.137.7:8452?encryption=none&fp=chrome&pbk=4u0go8Gi-J4BDtry0TYCGs5ICWyBgRw_EvnAbcPX6ms&security=reality&sid=6e713ccaf090&sni=amazonaws-china.com&spx=%2Fb0cd72080e9dbba&support-x25519mlkem768=true&type=tcp#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 166
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "link": "vless://1a038ff5-2d9e-4d19-9076-18af3c70d672@48.103.203.71:8445?encryption=none&fp=firefox&mode=gun&pbk=V-BZWAlTakICVLt6AyVFmFyipXV0mKaUQHsZkiBDJEY&security=reality&serviceName=k7f3qx9api&sid=a1b2c3d4e5f6a7b8&sni=ya.ru&type=grpc#Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 171
+   "latency": 145
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8443?encryption=none&fp=chrome&mode=gun&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&security=reality&sid=81628ceb&sni=ch3.skskks.top&type=grpc#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
+   "latency": 157
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://1a038ff5-2d9e-4d19-9076-18af3c70d672@48.103.203.71:8445?encryption=none&security=reality&sni=ya.ru&pbk=V-BZWAlTakICVLt6AyVFmFyipXV0mKaUQHsZkiBDJEY&sid=a1b2c3d4e5f6a7b8&fp=firefox&type=grpc&serviceName=k7f3qx9api#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 161
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://c10d882e-f5e0-4015-9987-c566e43ef8ad@nl3-g6k.wcloud.su:3019?alpn=h2&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=nl3-g6k.wcloud.su&type=grpc#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 166
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://c10d882e-f5e0-4015-9987-c566e43ef8ad@177.202.118.32:3019?security=tls&sni=nl3-g6k.wcloud.su&alpn=h2&fp=firefox&type=grpc&serviceName=grpc&mode=gun#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 178
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇦🇱",
+   "link": "vless://221227ab-e070-4302-aecb-09ab0346ccb5@147.45.221.88:443?security=tls&sni=nd2.efv.me&alpn=h2&fp=qq&type=grpc&serviceName=media.60d44c201fc77d48.SessionGateway#Бесплатный VPN tg:VLESSFORU 🇦🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 181
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?security=tls&type=grpc&mode=gun&serviceName=assets0949de8b9829&packetEncoding=xudp&alpn=h2&sni=lond-1.turbo-tunnel.com&fp=chrome&encryption=none#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 188
+  },
+  {
+   "name": "🇫🇮 Финляндия — Хельсинки 2",
+   "link": "vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@fi-reserv.alderfield.apruxdomain.xyz:8443?encryption=none&type=grpc&security=reality&serviceName=api&sni=chatgpt.com&fp=firefox&pbk=curfgvydJgmpmijm6QcMRHKk_BB1UADfhexLuh0pYAI#🇫🇮 Финляндия — Хельсинки 2",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 192
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://249de56d-b016-4a40-87b6-930148843d26@177.3.250.214:443?security=reality&sni=se03.kubservice.icu&fp=firefox&pbk=IWS55f_1c-aPE0Uk6VHwKEOsUlBciiZbgNXJt-B2hx4&type=grpc&serviceName=api.v2.SyncService#Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 193
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8449?encryption=none&fp=chrome&mode=gun&pbk=_nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI&security=reality&serviceName=s04dbffe7&sid=6b8336509ed43442&sni=ok.ru&type=grpc#Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "protocol": "vless",
+   "sub": 1,
    "latency": 194
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?alpn=h2&fp=firefox&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "trojan",
+   "sub": 1,
+   "latency": 203
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@31.77.13.118:443?security=tls&sni=smotry.sream-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=3ac4c20043&grpc-service-name=3ac4c20043#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "trojan",
+   "sub": 1,
+   "latency": 208
+  },
+  {
+   "name": "🇺🇸 США — Secaucus 2",
+   "link": "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@8746e2g.us14.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=-mhMi9KZasWjBJ5e8QOckaF7lfLC5F6LR0OVddCvDg4&sid=6a77083161571ff5&sni=8746e2g.us14.hopnode.icu&mode=gun&serviceName=05d3b008236c#🇺🇸 США — Secaucus 2",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 221
+  },
+  {
+   "name": "🇺🇸 США — Secaucus 3",
+   "link": "vless://45e66283-51ea-4184-8104-bef27b73b989@a67a39g.us12.safetunn.shop:443?type=grpc&security=reality&fp=firefox&pbk=S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs&sid=28b99a1914c6d218&sni=a67a39g.us12.safetunn.shop&serviceName=27275890f08a#🇺🇸 США — Secaucus 3",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 222
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8443/?type=grpc&encryption=none&flow=&sni=ch3.skskks.top&security=reality&pbk=M3x6rOCRV1qFgISa8a5Y6mozNUqya0Spy83yQGfStkY&sid=81628ceb#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
-   "latency": 199
-  },
-  {
-   "name": "🇨🇭 Швейцария — Цюрих",
-   "link": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@fcbda2g.ch1.h1clayd.click:443?encryption=none&type=grpc&security=reality&sni=fcbda2g.ch1.h1clayd.click&pbk=4-wFukWF_9gseyS__CzzRXpnMDXFQUVUGoMVzipFQjk&sid=382b3627f689eb99&fp=safari&serviceName=e5095a920705#🇨🇭 Швейцария — Цюрих",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 203
-  },
-  {
-   "name": "🇸🇪 Швеция — Стокгольм",
-   "link": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@0ec80ag.se-p1.hopnode.icu:443?encryption=none&type=grpc&security=reality&sni=0ec80ag.se-p1.hopnode.icu&fp=firefox&pbk=Rxmpro2h5fhYWMyOvmf_Wo-EcjVixCThdZAJwsstOE8&sid=95f0026670f74aee&serviceName=cc7ad600b3af#🇸🇪 Швеция — Стокгольм",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 210
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "link": "vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@185.151.241.227:2090?type=grpc&security=reality&fp=firefox&pbk=khJAhRisz0WPCosPf6GQBF8zqDG1bsBk9_QVdiZXREQ&sid=60cfa5be&sni=studio.lindenmark-studio.de&mode=multi&serviceName=cas-gb#Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 238
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://ea3c32ff-8f23-4cde-b6ff-beed320fba82@185.151.241.227:9443?type=grpc&security=reality&fp=firefox&pbk=WcTdiIeDMkJ2Fx9WwBi8bPccen2b8KqDmk9IGwUQGjw&sid=967bff6a&sni=studio.lindenmark-studio.de&mode=multi&serviceName=cas-nl#Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 243
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "link": "vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&fp=&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&security=reality&serviceName=df15f9ab7ee1&sid=36042356472229fd&sni=3ac64dg.msk5.hopnode.icu&type=grpc#Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 247
+   "latency": 223
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://b9497bf1-4d78-40d9-aa70-2a9a6921880c@brookhaven.moltex.click:443?alpn=h2&authority=brookhaven.moltex.click&encryption=none&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delay%22%3A%220%22%2C%22delays%22%3A%5B%220%22%5D%2C%22length%22%3A%2210-20%22%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&mode=gun&security=tls&serviceName=glush.wifi.v1&sni=brookhaven.moltex.click&type=grpc#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://ca416814-a49f-4994-8558-b0475df6b217@95.215.108.39:443?fp=firefox&pbk=IUDi85KWhVw-DF1KPwp__n3tpCSaGdE2qMbN-5NqyV0&security=reality&serviceName=grpc&sid=aff2c9d6&sni=www.redhat.com&type=grpc&encryption=none#Бесплатный VPN tg:VLESSFORU 🇩🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 248
+   "latency": 236
   },
   {
-   "name": "🇺🇸 США — Secaucus",
-   "link": "vless://45e66283-51ea-4184-8104-bef27b73b989@a67a39g.us12.safetunn.shop:443?type=grpc&security=reality&sni=a67a39g.us12.safetunn.shop&fp=firefox&pbk=S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs&sid=28b99a1914c6d218&serviceName=27275890f08a&mode=gun#🇺🇸 США — Secaucus",
+   "name": "tg:VLESSFORU top speed 🇫🇷",
+   "link": "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.177.9:443?security=reality&sni=h18.smart-life.agency&fp=firefox&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&sid=70c20a2f5a7d542e&type=grpc&serviceName=google.storage.v2.Storage#tg:VLESSFORU top speed 🇫🇷",
    "protocol": "vless",
-   "sub": 3,
-   "latency": 259
+   "sub": 1,
+   "latency": 245
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://b9279fee-e918-44b4-928b-336afa7dbdbe@45.133.149.220:443?type=grpc&security=reality&fp=firefox&pbk=VR6eM8drw5-r944xWYkmcs3MDCL45ghGtOQyMA-vjjo&sid=6661d6045d0849a8&sni=ac0b72g.nl-p1.safetunn.shop&serviceName=c028848c4dfb#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@95.182.89.112:443?flow=xtls-rprx-vision&fp=firefox&pbk=kIHkTkaKAznnPmIJvJsyyNmGQTWGC4_PctHYIhOmN24&security=reality&sid=29455a3a790acbd0&sni=mcus.67resserv67.info&type=tcp#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 263
+   "latency": 304
   },
   {
-   "name": "🇫🇷 Франция — Париж 2",
-   "link": "vless://55bd4521-3f45-4749-9855-6f37d0140984@ec5a2bg.es2.hopnode.icu:443?encryption=none&type=grpc&security=reality&sni=ec5a2bg.es2.hopnode.icu&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&sid=5bdc33e6167b1475&fp=chrome&serviceName=fbff9296e4c2#🇫🇷 Франция — Париж 2",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@us01.stillgrid.net:44444?flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&security=reality&sid=54e6b22bb76580ce&sni=us01.stillgrid.net&type=raw#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
-   "sub": 3,
-   "latency": 277
+   "sub": 1,
+   "latency": 323
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "link": "vless://96544c2f-2199-4cf2-bffc-df7e0105051e@212.193.162.88:4053?type=grpc&security=reality&encryption=none&sni=dzen.ru&fp=firefox&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&sid=c9feee60&serviceName=sx2053&mode=gun#Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@45.134.12.117:443?flow=xtls-rprx-vision&security=reality&sni=img-0f9qwhe8-fq093ju.datahubfiles.com&fp=firefox&pbk=rzOuGKSW_QLdzmfWpEZMipclMGm_H1OCNFFw3xBgnhc&sid=7b6afb306b031c55#Бесплатный VPN tg:VLESSFORU 🇫🇷",
    "protocol": "vless",
    "sub": 1,
-   "latency": 296
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://55bd4521-3f45-4749-9855-6f37d0140984@45.86.158.205:443/?type=grpc&encryption=none&flow=&serviceName=475640fa45ba&sni=c624e4g.de22.hopnode.icu&fp=chrome&security=reality&pbk=qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg&sid=c65dcdc7948e0259#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 309
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "link": "vless://b9497bf1-4d78-40d9-aa70-2a9a6921880c@fieldnotes.invisiblepath.beauty:443?encryption=none&type=grpc&mode=gun&serviceName=glush.pl.wifi.v1&authority=fieldnotes.invisiblepath.beauty&security=tls&sni=fieldnotes.invisiblepath.beauty&alpn=h2&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 311
-  },
-  {
-   "name": "🇨🇦 Канада — Монреаль",
-   "link": "vless://e82fb509-5254-438d-a724-cbc2c8e79adc@kana-up.mycarservhpdd10.ir:63969?mode=auto&path=/&security=reality&encryption=mlkem768x25519plus.native.0rtt.JT8OuRFRJgXrh_Oto5CPrvMMMiA7rFuXu62seaSTzF8&pbk=_mUohWR7mC1fMZxmRVEIXanVeJEpMg61JSy2XljtXiQ&fp=chrome&type=xhttp&sni=www.icloud.com&sid=b49d36bc2b688e9a#🇨🇦 Канада — Монреаль",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 313
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://9654a92d-7670-43d9-83ce-7f1bda8d2344@5.8.93.203:443?type=xhttp&security=reality&encryption=none&sni=challenge.worldoftanks.eu&fp=firefox&pbk=iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM&path=%2F&host=challenge.worldoftanks.eu&mode=auto#Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 375
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
-   "link": "vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9448?encryption=none&fp=firefox&mode=gun&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&serviceName=sxlv9448&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=grpc#Бесплатный VPN tg:VLESSFORU 🇱🇻",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 376
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "link": "vless://cc2ab5b7-aca2-42a8-a537-f74ee7cb85e0@138.124.242.39:8443?encryption=none&fp=firefox&mode=gun&pbk=9fefP1tMcKXxq7vetZ5mg0_4uxinfEKrLzg34exesWw&security=reality&serviceName=vless-grpc-reality&sid=af2b5df231c04eef&sni=pl.lolvpn.online&type=grpc#Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 438
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://60fd22ae-bae4-4813-9232-398b22652bd8@130.78.23.2:443?flow=xtls-rprx-vision&security=reality&sni=de3.global-cdn.org&fp=firefox&pbk=bg_o5_i-5MSy-t3CB3iyqIeI8Uqyy_wTP2kheJCXngg&sid=f7d0420b8ab26060&type=raw#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 455
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://399c9cc0-6b40-4e09-a1c6-be1aaecedbfe@82.139.242.104:35738?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo&sni=www.ebay.com&encryption=none#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 459
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://4a677799-92e2-41bf-88be-b84edfe2820a@196.240.125.236:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b182f95.sirius.com.de&alpn=h2&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 490
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇭🇰",
-   "link": "vless://906814df-0fa2-4c20-b061-d5c1a2131bdb@154.64.249.76:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=liangyan.top#Бесплатный VPN tg:VLESSFORU 🇭🇰",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 491
-  },
-  {
-   "name": "🌀 CYBERPORTAL | White List #17",
-   "link": "vless://97f8deb1-9bb2-5e81-b069-81ca809f7c24@82.40.62.137:2053?fp=edge&mode=auto&path=%2F&pbk=aWdMNx6OAzjKMWVEdxrxD-0U9i-NzXyuRRIiVdJHZE8&security=reality&sid=a43428ed58099200&sni=pl.illusion-vpn.ru&type=xhttp#%F0%9F%8C%80%20CYBERPORTAL%20%7C%20White%20List%20%2317",
-   "protocol": "vless",
-   "sub": 2,
-   "latency": 493
+   "latency": 389
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇪🇸",
-   "link": "vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.239:9543?security=reality&flow=xtls-rprx-vision&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf&fp=firefox&sni=storage.yandexcloud.net&type=tcp&headerType=none&host=storage.yandexcloud.net&path=%2F&encryption=none#Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@83.147.242.230:443?flow=xtls-rprx-vision&security=reality&sni=h8wfq9h89fqwhq8wf9.datahubfiles.com&fp=firefox&pbk=mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA&sid=496ec87bcb686a66#Бесплатный VPN tg:VLESSFORU 🇪🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 495
+   "latency": 395
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://679ffa40-510c-4800-b5fc-1141afa08a25@de.tlsov.pro:443?flow=xtls-rprx-vision&fp=qq&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&security=reality&sid=1000&sni=teamviewer.com&type=raw#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇨",
+   "link": "vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.125.26:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b186820.sirius.com.de&alpn=h2&fp=ios&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇸🇨",
    "protocol": "vless",
    "sub": 1,
-   "latency": 506
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://48c7af94-fa74-4b07-b075-74cb85432f75@48.103.202.60:443?type=xhttp&security=reality&encryption=none&sni=2-nl-60.snowdnvpno4.com&fp=firefox&pbk=oaVIznq8bsIg_ti2E-Zr4OgzxFCNTR4R61ZOed91ITU&sid=c86fd2ea710aa743&path=%2Fapi%2Fv1%2Fstream%2F&host=nl-60.snowdnvpno4.com&mode=auto#Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 507
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@193.233.127.196:8445?headerType=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&security=reality&flow=xtls-rprx-vision&type=tcp&encryption=none&sid=e632bdae512b4ccc&fp=chrome&sni=nl03.oasisv.su#Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 509
-  },
-  {
-   "name": "🇩🇪 Германия — Франкфурт 4",
-   "link": "vless://5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92@mcde.67resserv67.info:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=mcde.67resserv67.info&pbk=4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE&sid=29455a3a790acbd0&spx=%2F#🇩🇪 Германия — Франкфурт 4",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 510
+   "latency": 416
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
    "link": "vless://eba1353a-e926-476d-b92b-5370f85467be@179.253.160.59:8443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI&security=reality&sid=bcc28fb511500088&sni=nl12.zelviroi.org&type=tcp#Бесплатный VPN tg:VLESSFORU 🇬🇧",
    "protocol": "vless",
    "sub": 1,
-   "latency": 512
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=n-eu-oidh.amberfieldtech.com&fp=chrome&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&sid=3315a86ce173209a&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 515
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://88896e1e-f57f-4756-8b8c-03c957c52638@151.244.72.56:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=05f38d9594e5b99b&sni=n-eu-kdcs.cedarloopsync.com#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 516
-  },
-  {
-   "name": "🇩🇪 Германия — Франкфурт 2",
-   "link": "vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@d2.source-open.cc:443?encryption=none&type=xhttp&security=reality&sni=d2.source-open.cc&pbk=x3hvcm2GsiqkNhYvWkqYSNU2e48z-FwE6DerH4N8qEA&fp=firefox&path=%2Fqx7m2d&host=d2.source-open.cc#🇩🇪 Германия — Франкфурт 2",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 516
-  },
-  {
-   "name": "🇫🇷 Франция — Париж",
-   "link": "vless://c53ea5e9-ed8b-4990-805d-7f1d6451426c@durov.sky-vault.top:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=durov.sky-vault.top&fp=firefox&pbk=fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI&sid=3cbc3d737fb9c4af&spx=%2F#🇫🇷 Франция — Париж",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 516
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "link": "vless://b8a81f29-0a64-49b5-b2de-64499196bf0a@145.79.141.31:3224?flow=xtls-rprx-vision&security=reality&sni=pl2-vlv85.vpvr4ib84nuv6hdkt.ru&fp=firefox&pbk=nzLMl1f-eXxM4fedUNTof0Lk9Sg-SryCS3NXOsuyEE0&sid=301b31dd4385fd92#Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 518
+   "latency": 416
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@nl03.oasisv.su:8445?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=nl03.oasisv.su&fp=firefox&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&sid=e632bdae512b4ccc&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://6e9bf2c2-2531-4ac1-9cc3-d181b7f57008@196.240.125.29:8443?flow=xtls-rprx-vision&security=tls&sni=api-v1-6b18d7ee.sirius.com.de&alpn=h2&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "protocol": "vless",
    "sub": 1,
-   "latency": 518
-  },
-  {
-   "name": "🇩🇪 Германия — Франкфурт 7",
-   "link": "vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:3443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn.jsdelivr.net&fp=chrome&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&sid=3b729f8520c65f30&type=tcp&headerType=none#🇩🇪 Германия — Франкфурт 7",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 518
+   "latency": 418
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://ede99a99-241d-4435-9c83-3dc6886afd85@217.69.167.214:43000?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=217.69.167.214&pbk=9Tdu4aueAyXP09xWzjsvafcWiJgm6i5t_IyTy2D-L1c&sid=1e1ce2f0&fp=chrome&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://e31b930a-6d13-44aa-8694-4402cdd8c060@78.17.215.132:443?flow=xtls-rprx-vision&security=tls&sni=per95.enterquality.online&alpn=h2%2Chttp%2F1.1&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇩🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 520
+   "latency": 420
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://88896e1e-f57f-4756-8b8c-03c957c52638@n-eu-kdcs.cedarloopsync.com:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=05f38d9594e5b99b&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://aeb891b8-defc-4148-5355-b078eefc9a58@84.32.100.219:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=usw.org&pbk=gCKnSh8NVHxZ9G1H6yJk2V8c1PgsKe69JM1kT9l0GlQ&sid=3c49&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇩🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 520
+   "latency": 424
   },
   {
-   "name": "🇩🇪 Германия — Франкфурт 6",
-   "link": "vless://b8f74944-eece-4b77-bd5e-d7a37a737275@n-eu-oidh.amberfieldtech.com:2443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn.jsdelivr.net&fp=chrome&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&sid=a4dd201f832f2605&type=tcp&headerType=none#🇩🇪 Германия — Франкфурт 6",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://0c68b325-5c39-4b0d-b528-cdab82fc767e@84.75.64.122:443?flow=xtls-rprx-vision&security=reality&sni=875527t.de-p2.hopnode.icu&fp=firefox&pbk=NVkfKQribA_P8Q5kWg2-IEf6VP_FpURKxtz_WvSr1X4&sid=21bd66a6eed6fbff#Бесплатный VPN tg:VLESSFORU 🇬🇧",
    "protocol": "vless",
-   "sub": 3,
-   "latency": 522
+   "sub": 1,
+   "latency": 427
   },
   {
-   "name": "🇩🇪 Германия — Франкфурт 8",
-   "link": "vless://3878cfe7-36be-44d3-916d-08eb1ae0cec0@n-eu-oidh.amberfieldtech.com:3444?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn.jsdelivr.net&fp=chrome&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&sid=6470aaac3af29cfc&type=tcp&headerType=none#🇩🇪 Германия — Франкфурт 8",
+   "name": "🇳🇱 Нидерланды — Diemen",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@cdn-nl.theunknows.com:8448?encryption=none&extra=%7B%22xPaddingBytes%22%3A%20%22100-1000%22%7D&fp=chrome&mode=stream-one&path=%2Fstatic%2Fapp%2Fv3&pbk=jywmOLDkpNft8FBmRh4woIXGt5U-FEo1aeUve2Tkwz8&security=reality&sid=5b2164d77d858233&sni=cdn-nl.theunknows.com&type=xhttp#🇳🇱 Нидерланды — Diemen",
    "protocol": "vless",
    "sub": 3,
-   "latency": 522
+   "latency": 427
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.101:9543?encryption=none&flow=xtls-rprx-vision&fp=&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&security=reality&sid=123abcdf&sni=storage.yandexcloud.net&type=tcp#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://88896e1e-f57f-4756-8b8c-03c957c52638@151.244.72.56:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=n-eu-kdcs.cedarloopsync.com&fp=firefox&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=05f38d9594e5b99b#Бесплатный VPN tg:VLESSFORU 🇩🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 525
-  },
-  {
-   "name": "🇩🇪 Германия — Берлин",
-   "link": "vless://8676ffad-30c8-406e-8fb3-2248219d0466@de-tube-01.cccpbot.fuck-rkn.xyz:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=de.ussr.party&type=tcp#🇩🇪 Германия — Берлин",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 527
+   "latency": 435
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
-   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@ch2.skskks.top:8010?alpn=h2&encryption=none&fp=chrome&host=ch2.skskks.top&path=%2Fxh&security=tls&sni=ch2.skskks.top&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "link": "vless://b8a81f29-0a64-49b5-b2de-64499196bf0a@179.236.128.86:3421?flow=xtls-rprx-vision&security=reality&sni=ch1-6k5.wcloud.su&fp=firefox&pbk=ggmv5hp1odVTtTzJtS1KvVYfYif7YvGlAD00RihZIwM&sid=012306dcf6ccc4c8&type=raw#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
-   "latency": 530
+   "latency": 437
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://e31b930a-6d13-44aa-8694-4402cdd8c060@per95.enterquality.online:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&security=tls&sni=per95.enterquality.online&type=tcp#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 439
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@84.75.64.125:443?security=reality&sni=9aea33x.de28.hopnode.icu&fp=firefox&pbk=dli9NbbA_3V6fbY8JL1QvO36mVYFWd5gME6tjkjVlio&sid=4d88c02887f82b1f&type=xhttp&path=%2F18959ab9a687&mode=auto#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 439
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇴",
+   "link": "vless://e31b930a-6d13-44aa-8694-4402cdd8c060@167.104.109.118:2443?flow=xtls-rprx-vision&security=tls&sni=nor90.enterquality.online&alpn=h2%2Chttp%2F1.1&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇳🇴",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 439
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@api-netherlands.peregrine-sub.net:25497?flow=xtls-rprx-vision&fp=firefox&pbk=M3cW3uVtrRj74OwV9utDH4GtkPOFYTplPZvON6zTlno&security=reality&sid=cf26ac9caceaca85&sni=api-netherlands.peregrine-sub.net&type=raw#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 440
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://b214c5ce-6da1-492d-a166-da051607878b@45.9.14.2:30123?type=grpc&security=tls&encryption=none&sni=atelier.marmeliones.ru&fp=firefox&alpn=h2&serviceName=studio.asset.v2.SyncService&mode=gun#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@37.49.225.71:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=nl-globalcdn.msemse.ru&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&sid=c68cb2aa8432aeb8&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "protocol": "vless",
    "sub": 1,
-   "latency": 532
+   "latency": 441
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@89.34.219.104:2096?type=xhttp&security=reality&fp=firefox&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab&sni=www.hornbach.de&path=%2Fx7k2m9qa&mode=auto&extra=%7B&encryption=none#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "link": "vless://930c3311-0346-43f7-8066-74f91526827c@141.255.162.112:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ch1.onyxsecure.site&pbk=k2e-LTc99reqG1rlfXRi1gYBqb6o__a4-bRI3RVOExU&sid=bde04f2131adbdc2&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
-   "latency": 534
-  },
-  {
-   "name": "🇩🇪 Германия — Франкфурт 10",
-   "link": "vless://3878cfe7-36be-44d3-916d-08eb1ae0cec0@n-eu-oidh.amberfieldtech.com:9443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=cdn.jsdelivr.net&fp=chrome&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&sid=f0e7bc9cbdf5eab3&type=tcp&headerType=none#🇩🇪 Германия — Франкфурт 10",
-   "protocol": "vless",
-   "sub": 3,
-   "latency": 535
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 539
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?type=xhttp&security=tls&fp=firefox&sni=fi2.detectivegame.world&path=%2Fxh&host=fi2.detectivegame.world&mode=auto&encryption=none#Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 540
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?alpn=h2&encryption=none&fp=chrome&host=fi1.detectivegame.world&path=%2Fxh&security=tls&sni=fi1.detectivegame.world&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 541
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge&allowInsecure=0&flow=xtls-rprx-vision#Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 543
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://b2d933d4-fdff-4f4b-ad39-776daf8a8563@188.225.62.76:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=iS0HfYXNEjGXSYLLNBY_uc2ILSfOqqMpgKb_29jMxWI&security=reality&sid=4640a2f00a8b7e02&sni=data-1.1984vpn.ru&type=tcp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 544
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 545
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.250:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 547
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?alpn=h2&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 548
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.164:25353?flow=xtls-rprx-vision&security=reality&sni=storage-finland.peregrine-sub.net&fp=firefox&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&packetEncoding=xudp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 549
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://b8f74944-eece-4b77-bd5e-d7a37a737275@82.27.2.201:8443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&sid=3315a86ce173209a&sni=n-eu-oidh.amberfieldtech.com#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 551
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?security=tls&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&fp=chrome#Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 551
+   "latency": 441
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@143.246.202.102:8010?security=tls&sni=ch2.skskks.top&alpn=h2&fp=firefox&type=xhttp&host=ch2.skskks.top&path=%2Fxh&mode=auto#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
-   "latency": 552
+   "latency": 448
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://77f2b631-7a84-4d12-9777-3a148157944b@150.241.94.155:443?security=reality&flow=xtls-rprx-vision&fp=safari&pbk=iMq1GrPLFDrphFbqLCzulRjpl4Fv6FFHpWbwpSdueDA&sni=cndd.bestcats-video.online#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 450
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:4443?type=xhttp&security=reality&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&sni=status.kwaratskhelia.top&path=%2Fapi%2Fv2%2Fsync&mode=stream-one#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 451
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&fp=chrome&host=ch3.skskks.top&mode=auto&path=/xh&security=tls&sni=ch3.skskks.top&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 453
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://ec7555c5-5827-486c-adbc-5b0584e01a88@94.183.209.39:443?flow=xtls-rprx-vision&security=reality&sni=edge-70c92a.cdn-edge-cache.art&fp=firefox&pbk=_DGWZQ4zhNofSvUlOPT5yhiuuRepvNeUlcIZQLj8qmk&sid=35be62f32dff1481#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 453
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇴",
+   "link": "vless://e31b930a-6d13-44aa-8694-4402cdd8c060@nor90.enterquality.online:2443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=nor90.enterquality.online&type=raw#Бесплатный VPN tg:VLESSFORU 🇳🇴",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 454
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://07c8370f-1070-4142-825a-8ebeb90e2af7@31.59.152.10:443?flow=xtls-rprx-vision&security=reality&sni=sports.tvoevremya.sbs&fp=firefox&pbk=JNoGe6SIrG2tXDZ-Tpck4QRTT-di_sEfHpWuYbjU6Dk#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 457
+  },
+  {
+   "name": "🇩🇪 Германия — Франкфурт",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@de-fra-01.theunknows.com:8448?encryption=none&extra=%7B%22xPaddingBytes%22%3A%20%22100-1000%22%7D&fp=chrome&mode=stream-one&path=%2Fstatic%2Fapp%2Fv3&pbk=VE4MNOWPuhfRqzljS_ovruvIh8-jZctUhXXHt9uSUHg&security=reality&sid=1adfda90c7f2ee58&sni=static.theunknows.com&type=xhttp#🇩🇪 Германия — Франкфурт",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 458
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@nl-globalcdn.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uFBRHtAheJie6q5FT2yUwIPslSOBwoZb9uZzsolSKTE&security=reality&sid=c68cb2aa8432aeb8&sni=nl-globalcdn.msemse.ru&type=tcp#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 459
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://399c9cc0-6b40-4e09-a1c6-be1aaecedbfe@82.139.242.104:35738?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=CM0vAEuuLqfexrGRaaVquGcGU2udn4Y8FbmWVxlYVAo&sni=www.ebay.com#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 460
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://be58f7a0-f4a0-4f7f-9fda-9143f1e84462@178.214.108.51:443?flow=xtls-rprx-vision&security=reality&sni=53491.marovellia.xyz&fp=firefox&pbk=ax8KyOYnJhr4l_-VXcETx2gCcqSG4cMsYwLr15Pd5T4&sid=70b34b71#Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 461
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@89.34.219.104:2096?encryption=none&security=reality&sni=www.hornbach.de&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab&fp=firefox&type=xhttp&path=/x7k2m9qa&host=89.34.219.104&mode=auto#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 461
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://2dad0a95-42cd-4c80-8f8f-41b34277afc0@217.69.167.109:43000?flow=xtls-rprx-vision&security=reality&sni=217.69.167.109&fp=firefox&pbk=ZO-6cvZcKAXa-bYkxsn8BK1wYxRl61kSjSLIiF8bYTY&sid=574be2b6#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 469
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.148:443?flow=xtls-rprx-vision&security=reality&sni=swi-mws.msemse.ru&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&sid=eb13cdb2a5bce514#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 469
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://9cd226a1-f055-4389-b1f4-5918ef77d773@185.32.6.143:443?flow=xtls-rprx-vision&security=tls&sni=star-kpl1.dombyt.uk&alpn=http%2F1.1&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 469
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://88896e1e-f57f-4756-8b8c-03c957c52638@n-eu-kdcs.cedarloopsync.com:8443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=05f38d9594e5b99b&sni=n-eu-kdcs.cedarloopsync.com#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 470
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&fp=firefox&host=fi1.detectivegame.world&mode=auto&path=%2Fxh&security=tls&sni=fi1.detectivegame.world&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 472
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@132.243.212.91:443?flow=xtls-rprx-vision&security=reality&sni=pol2.baterium.space&fp=safari&pbk=2oHHIkllgatDlo7SyQYmffMt1ADF9sbkIeO9Agnrh1I#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 473
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@84.75.64.101:443?encryption=none&type=xhttp&security=reality&sni=900bc9x.pl9.hopnode.icu&pbk=GAuNKE8V6yFuWFJllkt-wi5d3RCe5-BxOUysu-N7h2Q&sid=17fc3b278d389caa&fp=firefox&path=/b17d1b001911&mode=auto#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 475
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@pol2.baterium.space:443?encryption=none&flow=xtls-rprx-vision&fp=safari&headerType=none&pbk=2oHHIkllgatDlo7SyQYmffMt1ADF9sbkIeO9Agnrh1I&security=reality&sni=pol2.baterium.space&spx=%2F&type=tcp#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 476
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://ec7555c5-5827-486c-adbc-5b0584e01a88@edge-70c92a.cdn-edge-cache.art:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_DGWZQ4zhNofSvUlOPT5yhiuuRepvNeUlcIZQLj8qmk&security=reality&sid=35be62f32dff1481&sni=edge-70c92a.cdn-edge-cache.art&spx=%2F&type=tcp#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 477
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://07c8370f-1070-4142-825a-8ebeb90e2af7@sports.tvoevremya.sbs:443?encryption=none&flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=JNoGe6SIrG2tXDZ-Tpck4QRTT-di_sEfHpWuYbjU6Dk&security=reality&sni=sports.tvoevremya.sbs&type=tcp#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 477
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://662cb5d7-6c77-45b4-8c51-5141ab3d1bbd@80.66.78.25:443?flow=xtls-rprx-vision&security=reality&sni=files67.rumost.top&fp=firefox&pbk=KZdYRVCYUADt37WH41yChksQdmVb6HnJ5vEHOQJLbi4&sid=2bbd1d1c0bc0161c#Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 479
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@84.75.64.211:25534?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=drive-germany.peregrine-sub.net&pbk=tNmq69p6JX3oCQ7elt29-My1HQVuoMo1TikbDIjWhDs&sid=115d5661e69741c5&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 480
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@nl03.oasisv.su:8445?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=nl03.oasisv.su&fp=firefox&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&sid=e632bdae512b4ccc&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 481
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://be58f7a0-f4a0-4f7f-9fda-9143f1e84462@5.199.4.150:443?flow=xtls-rprx-vision&security=reality&sni=ebbdc.lumariqis.com&fp=firefox&pbk=lvvYhaqMTSsjGM3LhVVATzVKtBjvnxxQXLFJ2zJmFWs&sid=0a4e2c80#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 486
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@ch2.skskks.top:8010?alpn=h2&encryption=none&fp=chrome&host=ch2.skskks.top&path=%2Fxh&security=tls&sni=ch2.skskks.top&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 488
+  },
+  {
+   "name": "🇬🇧 Британия — Лондон 3",
+   "link": "vless://eaeb11df-db7e-48e1-8083-2f8550cca695@uk5c.0a0.uk:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.apple.com&fp=chrome&pbk=VTxh-CPx7LZHTUiNrMRp9riFdsGYMUehgy1Gl8wyyzo&sid=4a1fc9b79d8314d4#🇬🇧 Британия — Лондон 3",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 488
+  },
+  {
+   "name": "🇩🇪 Германия — Франкфурт 3",
+   "link": "vless://679ffa40-510c-4800-b5fc-1141afa08a25@de.tlsov.pro:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=teamviewer.com&fp=qq&pbk=K42aHYxM9Lt1Tl4vF-OniHV5pNju-wnB_opA-hVihgs&sid=1000#🇩🇪 Германия — Франкфурт 3",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 490
+  },
+  {
+   "name": "🇩🇪 Германия — Берлин",
+   "link": "vless://0d937ecd-e91e-441e-b7f1-fd42dbfb8009@de2.hys.braidx.tech:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=edge&sni=de2.hys.braidx.tech&pbk=gMkxxxFo7F0gLBe93tRyfDKFSH0YlfTFPd7X-fHfJ1s&sid=abcded1950c35dcc&spx=%2F#🇩🇪 Германия — Берлин",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 491
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@fi1.detectivegame.world:8010?alpn=h2&encryption=none&fp=chrome&host=fi1.detectivegame.world&path=%2Fxh&security=tls&sni=fi1.detectivegame.world&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 496
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://8e28a23c-3fab-42a7-9929-bef6b44565e0@5.181.183.82:8452?encryption=none&fp=chrome&pbk=4u0go8Gi-J4BDtry0TYCGs5ICWyBgRw_EvnAbcPX6ms&security=reality&sid=6e713ccaf090&sni=amazonaws-china.com&spx=%2Fb0cd72080e9dbba&support-x25519mlkem768=true&type=tcp#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 496
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://ea3aea03-9b34-4e4f-b65a-c6845db78b46@80.74.24.31:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=stats.vk-portal.net&fp=firefox&pbk=6eN2NciEaZis5J4muRRqpfLQ1OglI3A8lNSTmAGo6Do&sid=3c6fc84d#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 496
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@drive-germany.peregrine-sub.net:25534?flow=xtls-rprx-vision&fp=firefox&pbk=tNmq69p6JX3oCQ7elt29-My1HQVuoMo1TikbDIjWhDs&security=reality&sid=115d5661e69741c5&sni=drive-germany.peregrine-sub.net&type=raw#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 497
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://e343215b-5b44-4f09-ad55-e85ac61f8fd5@fi2.huananconn.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=fi2.huananconn.xyz&fp=qq&pbk=O6EHS3Et8tzFn2Ci2XqOuF9abCLmAgScaVX59UfwZGg&sid=1ca3a17b8729&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 498
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@144.31.150.14:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww&sid=56cf3d9448b626bf&sni=fi-outgress.cdn.msemse.ru#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 501
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@72.56.41.134:443?flow=xtls-rprx-vision&fp=firefox&pbk=LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4&security=reality&sid=c47eebaddf019503&sni=usa3.nfnpx.online&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 506
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@157.254.38.210:20003?security=tls&sni=hk.catxstar.com&type=tcp&fp=chrome#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "trojan",
    "sub": 1,
-   "latency": 552
+   "latency": 506
+  },
+  {
+   "name": "🇩🇪 Германия — Франкфурт 5",
+   "link": "vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:3444?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn.jsdelivr.net&fp=chrome&pbk=-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc&sid=ee51be1a0a1a8ca7#🇩🇪 Германия — Франкфурт 5",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 520
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "link": "vless://54b7761a-113d-4f4c-8552-95cf3e314f15@195.216.168.239:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&host=storage.yandexcloud.net&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 531
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 533
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "link": "vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 533
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.229:8443?alpn=h2&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 533
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 535
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.251:8443?security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge&allowInsecure=0&flow=xtls-rprx-vision#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 541
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://0c68b325-5c39-4b0d-b528-cdab82fc767e@84.75.64.201:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=6afe6ft.ee1.hopnode.icu&pbk=8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU&sid=83ccdf1a74af46f1&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 542
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.250:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 543
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.237:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 543
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇿",
+   "link": "vless://8e28a23c-3fab-42a7-9929-bef6b44565e0@13.143.254.117:8445?fp=chrome&pbk=whxIDBa2rUSXNRt4-4QDFRrek94i9z3nSe9wHXinfzY&security=reality&sid=3f8ad1&sni=www.sony.co.cr&spx=%2Ff83323810ecbeb8&support-x25519mlkem768=true&type=raw#Бесплатный VPN tg:VLESSFORU 🇨🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 545
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇬",
+   "link": "vless://e41cbdee-c936-4004-bff2-cfe71b5e3255@77.221.150.181:2066?encryption=none&flow=xtls-rprx-vision&fp=&pbk=L93OxrFez67ebzgltMo_9Orj9evPXeWvTkAjmCpm0m4&security=reality&sid=1b2a3f&sni=google.com&type=tcp#Бесплатный VPN tg:VLESSFORU 🇸🇬",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 548
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
@@ -458,627 +633,816 @@
    "latency": 552
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@144.31.217.89:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=tse1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 554
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "link": "vless://44f8a14f-9313-4eb3-9820-2dde4fff0f0a@189.74.116.46:443?flow=xtls-rprx-vision&security=reality&sni=api.orbilume.top&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:8448?encryption=none&type=xhttp&security=reality&path=%2Fstatic%2Fapp%2Fv3&host=109.122.201.190&mode=stream-one&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&sni=ok.ru&fp=firefox&pbk=_nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI&sid=6b8336509ed43442#Бесплатный VPN tg:VLESSFORU 🇸🇪",
    "protocol": "vless",
    "sub": 1,
    "latency": 555
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 563
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.206:8443?security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge&allowInsecure=0&flow=xtls-rprx-vision#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 564
+   "latency": 559
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.197:8443?security=tls&type=tcp&sni=6b128932-v4.cervantes.org.uk&fp=edge&flow=xtls-rprx-vision&encryption=none#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 563
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇾",
+   "link": "trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@45.15.141.189:443?security=tls&sni=main.rf-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#Бесплатный VPN tg:VLESSFORU 🇨🇾",
+   "protocol": "trojan",
+   "sub": 1,
+   "latency": 568
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://d3f69409-2298-4d9f-adf1-c90812f0bffa@84.75.64.246:443?security=reality&sni=b2f3fet.tr2.safetunn.shop&fp=firefox&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 569
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?flow=xtls-rprx-vision&fp=chrome&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 569
+  },
+  {
+   "name": "🇹🇷 Турция — Стамбул",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-01.theunknows.com:8448?encryption=none&extra=%7B%22xPaddingBytes%22%3A%20%22100-1000%22%7D&fp=chrome&mode=stream-one&path=%2Fstatic%2Fapp%2Fv3&pbk=QoPrP2BnGABXGo6bYKGsjxY4E_790xIqH3X00BsI7w4&security=reality&sid=e32546748a3c3970&sni=www.apple.com&type=xhttp#🇹🇷 Турция — Стамбул",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 569
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.221:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 564
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?security=tls&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk&type=tcp&fp=edge&allowInsecure=0#Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 565
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=edge#Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 565
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "link": "vless://1f97e774-b80e-4de3-be02-ac328c9dc331@91.224.75.58:443?security=reality&sni=wiadomosci.wp.pl&fp=firefox&pbk=P4OSqXzDh2BUzoGsJm8rbR9Usdx-QmCdVrPSuhDL03U&sid=104a504f496f31f1&type=xhttp&host=wiadomosci.wp.pl&path=%2F2f0a0b5e2-4de8-daddb-d5f646cfb-50-0793dd-ddccf90b50-7354155349366784a&mode=packet-up#Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 566
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 566
+   "latency": 570
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.220:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 566
+   "latency": 573
   },
   {
-   "name": "🇸🇪 Швеция — Стокгольм 2",
-   "link": "vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@swe2.baterium.space:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=swe2.baterium.space&fp=safari&pbk=iLN3k0fC_wfIm-UiBJ-zM4TGDaUnoSJupvdfc66gqxA&spx=%2F#🇸🇪 Швеция — Стокгольм 2",
+   "name": "tg:VLESSFORU 🇺🇸",
+   "link": "vless://ae9dc139-1208-4c31-a029-855f4c0ed296@r4v9-ru.cdnpro.online:8443?encryption=none&extra=%7B%22xmux%22%3A+%7B%22cMaxLifetimeMs%22%3A+0%2C+%22maxConcurrency%22%3A+%2216-32%22%2C+%22hKeepAlivePeriod%22%3A+15%2C+%22hMaxRequestTimes%22%3A+%22600-900%22%2C+%22hMaxReusableSecs%22%3A+%221800-3000%22%7D%2C+%22xPaddingBytes%22%3A+%22100-1000%22%2C+%22scMaxBufferedPosts%22%3A+30%2C+%22scMaxEachPostBytes%22%3A+1000000%2C+%22scMinPostsIntervalMs%22%3A+30%2C+%22scStreamUpServerSecs%22%3A+%2220-80%22%7D&mode=auto&path=%2Fapi%2Fupdate&pbk=MG6mFNkVo2uE_134GzDPm-ZKCrz5C7vOFUaLv3TfiVA&security=reality&sid=4fc4d343ed9e3141&sni=apiruss.shop&spx=%2F&type=xhttp&fp=safari#tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 574
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇦🇺",
+   "link": "vless://8d425d5f-d958-5733-aa62-d65a75ce593c@113.20.5.153:443?flow=xtls-rprx-vision&security=reality&sni=d.bsbb.cc&fp=firefox&pbk=Dvsg3U5Y-4WA3J4mKLAs8azAnUeJYgwC3u6ydyiCXzQ&sid=d6c90c927056fa89#Бесплатный VPN tg:VLESSFORU 🇦🇺",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 576
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@109.122.201.190:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_nWd7-fiMCQIkexIV9jWzi0bx43uNLcGH_oOVV5N5BI&security=reality&sid=6b8336509ed43442&sni=ok.ru&type=tcp#Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 578
+  },
+  {
+   "name": "🇩🇪 Германия — Франкфурт 2",
+   "link": "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&security=reality&sid=be7988e8&sni=www.bing.com&spx=%2F&type=tcp#🇩🇪 Германия — Франкфурт 2",
    "protocol": "vless",
    "sub": 3,
-   "latency": 566
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "trojan://ee44cc4a7f1149e1aff5f0c9a806730e@201.24.51.186:9444?type=tcp&security=tls&sni=ru12.abyssguard.online&fp=chrome&alpn=h2%2Chttp%2F1.1#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "trojan",
-   "sub": 1,
-   "latency": 567
+   "latency": 581
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.205:8443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.213:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 567
+   "latency": 585
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://271ad851-712b-4cb7-bc75-007771ce8213@84.75.64.131:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=e9cc2et.se-p1.hopnode.icu&fp=firefox&pbk=UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8&sid=a712c20c9ae9fc24#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "name": "🇳🇱 Нидерланды — Амстердам",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@amws.nl.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=amws.nl.msemse.ru&pbk=5UOYrwJxox0YllW7XaoZf6SCHXrf-FgSHXLlddzX5wY&sid=ddd8ad4af8e61f9b&spx=%2F#🇳🇱 Нидерланды — Амстердам",
    "protocol": "vless",
-   "sub": 1,
-   "latency": 571
+   "sub": 3,
+   "latency": 585
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@ch3.skskks.top:8010?type=xhttp&headerType=none&security=tls&encryption=none&sni=ch3.skskks.top&fp=chrome&alpn=h2&path=%2Fxh&host=ch3.skskks.top#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
-   "latency": 577
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
-   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@185.103.164.69:8010?encryption=none&fp=chrome&host=ch3.skskks.top&mode=auto&path=/xh&security=tls&sni=ch3.skskks.top&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇨🇭",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 578
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@aa4de5t.se-p1.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&security=reality&sid=227f99523234d6c5&sni=aa4de5t.se-p1.hopnode.icu&type=tcp#Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 578
+   "latency": 587
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
-   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.198:8443?encryption=none&flow=xtls-rprx-vision&fp=edge&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.212:8443?flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&fp=chrome#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 581
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.138:25353?flow=xtls-rprx-vision&security=reality&sni=storage-finland.peregrine-sub.net&fp=chrome&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 594
+   "latency": 588
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://b7c382b1-88e1-4c2b-a168-7b8cac06d1b9@201.24.51.186:8443?type=xhttp&security=reality&fp=firefox&pbk=qUseZmNvqTW4wdekq-WYq3VPGC3Zg9L1T2cMisJNu08&sid=28a8c80f&sni=yandex.net&path=/d81fa93bc07e&mode=auto#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?security=tls&sni=n-eu-kdcs.cedarloopsync.com&fp=chrome&type=ws&path=%2Fws-vless-free&host=n-eu-kdcs.cedarloopsync.com#Бесплатный VPN tg:VLESSFORU 🇩🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 599
+   "latency": 589
   },
   {
-   "name": "LTE/5G TgOnly Все операторы 🇪🇺",
-   "link": "vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=chrome&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&headerType=none&path=/#LTE/5G TgOnly Все операторы 🇪🇺",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.222:8443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=6b128932-v4.cervantes.org.uk&type=tcp&headerType=none#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 602
+   "latency": 590
   },
   {
-   "name": "tg:VLESSFORU top speed 🇲🇩",
-   "link": "vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=firefox&type=xhttp&path=/xmpp-websocket/&host=jitsi.cfdatasync.ru&mode=packet-up#tg:VLESSFORU top speed 🇲🇩",
+   "name": "🇸🇬 Сингапур — Сингапур",
+   "link": "vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@xdq4zjzme.szf-node.552213.xyz:2105?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#🇸🇬 Сингапур — Сингапур",
    "protocol": "vless",
-   "sub": 1,
-   "latency": 606
+   "sub": 3,
+   "latency": 596
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@85.198.99.24:8443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ads.x5.ru&fp=chrome&pbk=7DA8zRXZRlBGSTVghg3IaWVQG77KNbdr0fixw7HnFG0&sid=31aed963a07b895b#Бесплатный VPN tg:VLESSFORU 🇷🇺",
+   "name": "🇹🇷 Турция — Стамбул 2",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@tr-bur-02.theunknows.com:8448?encryption=none&extra=%7B%22xPaddingBytes%22%3A%20%22100-1000%22%7D&fp=chrome&mode=stream-one&path=%2Fstatic%2Fapp%2Fv3&pbk=mIZMrE0_Fahhsi4NST4rR6MtCJV2m_0nenSjvDyHORc&security=reality&sid=395b24678c59e4fc&sni=www.apple.com&type=xhttp#🇹🇷 Турция — Стамбул 2",
    "protocol": "vless",
-   "sub": 1,
-   "latency": 606
+   "sub": 3,
+   "latency": 601
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "link": "vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=6a64d6t.pl5.hopnode.icu&fp=firefox&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&sid=ade1cf236f098397#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@9aea33x.de28.hopnode.icu:443?encryption=none&fp=firefox&mode=auto&path=%2F18959ab9a687&pbk=dli9NbbA_3V6fbY8JL1QvO36mVYFWd5gME6tjkjVlio&security=reality&sid=4d88c02887f82b1f&sni=9aea33x.de28.hopnode.icu&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇬🇧",
    "protocol": "vless",
    "sub": 1,
-   "latency": 607
+   "latency": 604
+  },
+  {
+   "name": "🇺🇸 США — Вашингтон",
+   "link": "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@80d592x.nl6.hopnode.icu:443?encryption=none&fp=firefox&mode=auto&path=%2F322e3f92e2b2&pbk=4_HPb7PPrYkXe6ghq3-tqWaDi-wCNXafzjdvmtRyGz8&security=reality&sid=775fa59a672e4cbc&sni=80d592x.nl6.hopnode.icu&type=xhttp#🇺🇸 США — Вашингтон",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 604
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇦🇱",
+   "link": "vless://72ea2b0f-7958-4089-90bf-d9e6a3e00ca8@45.82.13.86:443?flow=xtls-rprx-vision&security=reality&sni=nl02.oasisv.su&fp=firefox&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&sid=e632bdae512b4ccc&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇦🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 618
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://b214c5ce-6da1-492d-a166-da051607878b@atelier.marmeliones.ru:30123?alpn=h2&fp=firefox&mode=gun&security=tls&serviceName=studio.asset.v2.SyncService&sni=atelier.marmeliones.ru&type=grpc#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@swi-mws.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&security=reality&sid=eb13cdb2a5bce514&sni=swi-mws.msemse.ru&type=tcp#Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "protocol": "vless",
    "sub": 1,
-   "latency": 608
+   "latency": 624
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@85.198.99.24:8444?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=sru2.hat.onl&fp=chrome&pbk=7DA8zRXZRlBGSTVghg3IaWVQG77KNbdr0fixw7HnFG0&sid=31aed963a07b895b#Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 613
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@153.56.228.250:25353?security=reality&encryption=none&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage-finland.peregrine-sub.net&sid=664b92f5168dd1b4#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 614
-  },
-  {
-   "name": "LTE/5G Все операторы 🇪🇺",
-   "link": "vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=gXCfP13vkFzfDigimQF9xmZWKFDXuJCyAZaBYbhyvT0&security=reality&sid=7ff3898f&sni=5post-gate.x5.ru&type=tcp#LTE/5G Все операторы 🇪🇺",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "link": "vless://5788c099-b46c-470b-b984-11a31a67ac64@168.113.252.209:443?flow=xtls-rprx-vision&security=reality&sni=lake.gaznw.my&fp=qq&pbk=o-r78pJoatRHP5RGYhjxbhm-33lQWuf2jjlEs1L8sjQ&sid=9987250e5611c0d2#Бесплатный VPN tg:VLESSFORU 🇱🇻",
    "protocol": "vless",
    "sub": 1,
    "latency": 625
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://40af2e3c-2db0-45fe-9612-f05a76b1cafd@89.34.219.104:2098?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.hornbach.de&fp=chrome&pbk=fB9Et0wHPMI61I3Y4UiS_0WmXoNYF7slrm9tLxKIRWs&sid=916f4eab#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 633
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://ed32022f-37da-4e8c-9d91-9df26fd36843@84.75.64.188:443?security=reality&sni=d065dex.nl6.hopnode.icu&fp=firefox&pbk=aNLyZk3Mo7N8ZHxtLO88lRXHbXhWED5m6lwXfaADjTI&sid=1212565c5f957998&type=xhttp&path=%2F172d2659ead8&mode=auto#Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 645
-  },
-  {
-   "name": "🇹🇷 Турция — Стамбул",
-   "link": "vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY&sid=35743ad235e9b7aa&sni=6eceedt.tr2.safetunn.shop#🇹🇷 Турция — Стамбул",
+   "name": "🇪🇪 Эстония — Таллин",
+   "link": "vless://2f41268c-bbfd-42bf-9888-a591d08c6638@api.b00b1.static-pulse.uk:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=firefox&sni=api.b00b1.static-pulse.uk&pbk=2zlxDexIJMc3vHGkQPMZ6v1fCH9mFRINMlV0o1_Y9nU&sid=558cc4bd033ec30b&spx=%2F#🇪🇪 Эстония — Таллин",
    "protocol": "vless",
    "sub": 3,
-   "latency": 648
+   "latency": 625
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
-   "link": "vless://2db97b2a-8ce7-484c-99b2-51d96e563937@95.182.80.144:8443?security=reality&encryption=none&pbk=yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI&headerType=none&fp=chrome&type=tcp&sni=www.speedtest.net&sid=52c46bf7fdd3b5be#Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "name": "🇫🇮 Финляндия — Хельсинки 4",
+   "link": "vless://64f59576-d568-4ef5-a041-83aad7f48f99@zerovpnn.duckdns.org:24445?encryption=none&type=xhttp&security=reality&path=%2F20bc1d07aa38&mode=auto&sni=www.microsoft.com&fp=chrome&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&sid=5643afdd2793a08c#🇫🇮 Финляндия — Хельсинки 4",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 641
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇲🇩",
+   "link": "vless://02760a90-7bd9-428f-8232-e2f470a776e5@83.141.79.213:443?encryption=none&security=reality&sni=jitsi.cfdatasync.ru&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=84049cca0dcba66b&fp=firefox&type=xhttp&path=/xmpp-websocket/&host=jitsi.cfdatasync.ru&mode=packet-up#Бесплатный VPN tg:VLESSFORU 🇲🇩",
    "protocol": "vless",
    "sub": 1,
-   "latency": 653
+   "latency": 646
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇨",
+   "link": "vless://00c68fd3-1cb9-49f6-9804-e729e53a52ee@196.196.148.190:443?flow=xtls-rprx-vision&security=reality&sni=9eef1ft.lt6.hopnode.icu&fp=firefox&pbk=IIelZMS1p0xdUta52SP3oIscB9Q3rdAoVmbtLauLH1E&sid=d5b1487c3e968ea6#Бесплатный VPN tg:VLESSFORU 🇸🇨",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 656
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@45.141.119.123:443?flow=xtls-rprx-vision&security=reality&sni=swi-mws.msemse.ru&fp=firefox&pbk=nwdK4xjPOyzJol-WvLA1IxL9hdXmOJp7W6KOXWY2yyw&sid=eb13cdb2a5bce514#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 659
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://db8494dd-389e-4bda-985a-14f79ccabe79@129.101.99.45:443?security=tls&sni=vod1.fragbase.club&alpn=h2&type=xhttp&host=vod1.fragbase.club&path=%2Fstatic%2Fchunk%2Ff2a94e46&mode=auto&allowInsecure=0&fp=safari&encryption=none#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.253:8010?type=xhttp&security=tls&fp=firefox&sni=fi2.detectivegame.world&path=%2Fxh&host=fi2.detectivegame.world&mode=auto&encryption=none#Бесплатный VPN tg:VLESSFORU 🇫🇮",
    "protocol": "vless",
    "sub": 1,
-   "latency": 658
+   "latency": 663
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://db8494dd-389e-4bda-985a-14f79ccabe79@vod1.fragbase.club:443?alpn=h2&encryption=none&extra=%7B%22xmux%22%3A&fp=chrome&host=vod1.fragbase.club&mode=auto&path=%2Fstatic%2Fchunk%2Ff2a94e46&security=tls&sni=vod1.fragbase.club&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 665
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇹🇷",
-   "link": "vless://b5fa8497-0473-44e0-b85c-30e3151ba72a@206.1.96.242:4545?mode=auto&path=/&security=reality&encryption=none&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&fp=chrome&type=xhttp&sni=www.aparat.com&sid=1d1307693a8f18f9#Бесплатный VPN tg:VLESSFORU 🇹🇷",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 672
-  },
-  {
-   "name": "🇫🇮 Финляндия — Хельсинки",
-   "link": "vless://64f59576-d568-4ef5-a041-83aad7f48f99@zerovpnn.duckdns.org:24445?encryption=none&type=xhttp&security=reality&path=%2F20bc1d07aa38&mode=auto&sni=www.microsoft.com&fp=chrome&pbk=RNizoSeyTZa_4I0s2AxO651rITsFVK9BoAA9fvOorXA&sid=5643afdd2793a08c#🇫🇮 Финляндия — Хельсинки",
+   "name": "🇧🇬 Болгария — София",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@bg-sof-01.theunknows.com:8448?encryption=none&type=xhttp&security=reality&path=%2Fstatic%2Fapp%2Fv3&host=bg-sof-01.theunknows.com&mode=stream-one&extra=%7B%22xPaddingBytes%22%3A%22100-1000%22%7D&sni=www.apple.com&fp=chrome&pbk=eNGIvJdmdvkyjTjjOCrImYxCMoEh-DwuXpJ8tM3i8iE&sid=d023#🇧🇬 Болгария — София",
    "protocol": "vless",
    "sub": 3,
-   "latency": 675
+   "latency": 679
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://ed32022f-37da-4e8c-9d91-9df26fd36843@d065dex.nl6.hopnode.icu:443?type=xhttp&security=reality&fp=firefox&pbk=aNLyZk3Mo7N8ZHxtLO88lRXHbXhWED5m6lwXfaADjTI&sid=1212565c5f957998&sni=d065dex.nl6.hopnode.icu&path=%2F172d2659ead8&mode=auto&encryption=none#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "name": "🇩🇪 Германия — Франкфурт 8",
+   "link": "vless://ff893538-4260-4236-8a20-055e9d45c0ce@vde.b.qaz.it.com:9543?security=reality&encryption=none&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=storage.yandexcloud.net&sid=123abcdf#🇩🇪 Германия — Франкфурт 8",
    "protocol": "vless",
-   "sub": 1,
-   "latency": 677
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "link": "vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@199.19.77.87:443?type=grpc&security=reality&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&sni=a5f590g.nl26.hopnode.icu&serviceName=929bd1552ca3#Бесплатный VPN tg:VLESSFORU 🇵🇱",
-   "protocol": "vless",
-   "sub": 1,
+   "sub": 3,
    "latency": 680
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://ec55cce3-9349-42a5-a90e-75755f636a4a@n-eu-kdcs.cedarloopsync.com:10443?&security=tls&fp=chrome&packet-encoding=xudp&sni=n-eu-kdcs.cedarloopsync.com&type=ws&headerType=none&host=n-eu-kdcs.cedarloopsync.com&path=%2Fws-vless-free#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "name": "tg:VLESSFORU 🇺🇸",
+   "link": "vless://ae9dc139-1208-4c31-a029-855f4c0ed296@45.153.188.160:443?security=tls&sni=rsy8-ru.cdnpro.online&alpn=h2%2Chttp%2F1.1&type=xhttp&path=%2Fapi%2Fupdate&mode=auto&fp=chrome#tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 681
+   "latency": 686
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@155.212.145.89:2052?type=raw&security=reality&flow=xtls-rprx-vision&sni=tee1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "name": "🇸🇪 Швеция — Стокгольм 3",
+   "link": "vless://7d63243c-983e-44db-a1b8-13dc3fd6f7a2@swe2.baterium.space:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=swe2.baterium.space&fp=safari&pbk=iLN3k0fC_wfIm-UiBJ-zM4TGDaUnoSJupvdfc66gqxA#🇸🇪 Швеция — Стокгольм 3",
    "protocol": "vless",
-   "sub": 1,
-   "latency": 682
+   "sub": 3,
+   "latency": 693
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "link": "vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&security=reality&sid=2c88f347d4db6b6c&sni=9a7c6ct.msk5.hopnode.icu&type=tcp#Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 684
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://3878cfe7-36be-44d3-916d-08eb1ae0cec0@n-eu-oidh.amberfieldtech.com:10443?host=n-eu-oidh.amberfieldtech.com&path=%2Fws-vless-free&security=tls&sni=n-eu-oidh.amberfieldtech.com&type=ws#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 684
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?security=tls&type=xhttp&path=%2F3d1dff6cb6b2&host=ru1.meowcat.me&packetEncoding=none&alpn=h2&sni=ru1.meowcat.me&fp=chrome&mode=auto#Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 685
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇺",
-   "link": "vless://13cf35dd-1ba3-413e-b131-000a8f63a3e0@147.45.245.7:25565?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=kookas.fi&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6#Бесплатный VPN tg:VLESSFORU 🇱🇺",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 689
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://4411b617-20d4-4cae-a7d9-15012bfa847b@201.24.125.191:25570?flow=xtls-rprx-vision&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp&fp=edge#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://06154ec0-a2bb-4b34-b32f-5c505f96a06f@95.163.209.247:443?security=reality&sni=seedance25.neuroseti.info&fp=firefox&pbk=87MlVLlUdyNhLfxhktmWtzp6UAInFjzwvyVg1A7Zgz8&sid=03f1e073fa9e42ac&type=xhttp&path=%2Fapi%2Fgenerate&mode=auto#Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "protocol": "vless",
    "sub": 1,
    "latency": 694
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇹",
-   "link": "vless://252d0866-314c-41f9-8d3c-c5382b6b94e2@159.194.237.209:443?type=xhttp&security=reality&encryption=none&sni=ap.recoappl.site&fp=firefox&pbk=iQHZ8P9dGQ9hEkXJ2HSpKFYi-i8Lr8hIjjNYibFy3Bw&sid=ca0a73805e72d57f&path=%2F&mode=auto#Бесплатный VPN tg:VLESSFORU 🇱🇹",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 705
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@155.212.145.89:4443?type=raw&security=reality&flow=xtls-rprx-vision&sni=tse1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#Бесплатный VPN tg:VLESSFORU 🇸🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 707
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@155.212.145.89:2083?type=raw&security=reality&flow=xtls-rprx-vision&sni=tpl1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 712
-  },
-  {
-   "name": "LTE/5G MTS Beeline Tele2 🇪🇺",
-   "link": "vless://e5045860-3aad-45ef-9d66-1532ee0bfdc1@185.229.9.42:49072?flow=xtls-rprx-vision&security=reality&sni=adm.lowriderclub.fans&fp=firefox&pbk=FIMwlRIFyIJsG9kBRLGdZCke2mVkhJHrss-0454HzAs&sid=295b1ba4263d8884#LTE/5G MTS Beeline Tele2 🇪🇺",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 720
-  },
-  {
-   "name": "🇵🇱 Польша — Гданьск",
-   "link": "vless://e32088ce-d8c9-4a23-b4b1-07e124ae036d@analniy-vixlop.yarkiye-okna-defiz.pro:12496?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&fp=edge&sni=wn-pl46.static-s3.org&pbk=hQRNi6dg40VTAow6gR0IPGEFf4WZQ9Qn-MxOmGM87QA&sid=f83479919d4b500a&spx=%2F#🇵🇱 Польша — Гданьск",
+   "name": "🇫🇮 Финляндия — Хельсинки",
+   "link": "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@3312eax.fi20.hopnode.icu:443?encryption=none&type=xhttp&security=reality&fp=firefox&sni=3312eax.fi20.hopnode.icu&pbk=Hbx0qgK7c4tZRCeMw5zSGIuDPUxuheA5wy2DF0uwEmc&sid=cb695ffa6f1d4924&path=%2F185c91729627&mode=auto#🇫🇮 Финляндия — Хельсинки",
    "protocol": "vless",
    "sub": 3,
-   "latency": 725
+   "latency": 713
   },
   {
-   "name": "🇷🇺 Россия — Санкт-Петербург",
-   "link": "vless://1b156d72-7fdf-001e-94fa-a1c89624d845@lk.injlab.org:54002?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&sni=lk.injlab.org&fp=firefox&pbk=1WWCm1gHVrghowSVLWlBq_ofcJThgEYUclB1oR22bBg&sid=3190c903&spx=%2F#🇷🇺 Россия — Санкт-Петербург",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://740b9c33-3f1a-4269-bd09-a9fa7e4a80c1@201.24.125.191:25570?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
    "protocol": "vless",
-   "sub": 3,
+   "sub": 1,
+   "latency": 714
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@185.5.74.25:443?flow=xtls-rprx-vision&security=reality&sni=img-kz2-v9h31fjw4b7.datahubfiles.com&fp=firefox&pbk=7OZY-rlZ-FNXh0Jh1ZcvCoFHrNWhBVAt02aNFeMNwBg&sid=84cbc42222e76d9e#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 717
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-kz2-v9h31fjw4b7.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=img-kz2-v9h31fjw4b7.datahubfiles.com&fp=firefox&pbk=7OZY-rlZ-FNXh0Jh1ZcvCoFHrNWhBVAt02aNFeMNwBg&sid=84cbc42222e76d9e&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 721
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇲🇾",
+   "link": "vless://fc1f175c-e90b-436f-8814-f4a742e6fa0e@104.233.251.148:443?flow=xtls-rprx-vision&security=reality&sni=www.17173.com&fp=firefox&pbk=v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4&sid=8bf0455972fa9141#Бесплатный VPN tg:VLESSFORU 🇲🇾",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 723
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇹🇷",
+   "link": "vless://01e2802a-6bed-41cc-b9e7-c8aa24435129@5.175.136.44:443?security=tls&sni=homeindigo.comparecarprices.org&fp=firefox&type=ws&path=%2Fmedia%2Fws%2F#Бесплатный VPN tg:VLESSFORU 🇹🇷",
+   "protocol": "vless",
+   "sub": 1,
    "latency": 727
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇨",
-   "link": "vless://9be16b8a-41c9-4c85-b317-74410633a06a@45.130.254.136:30908?security=reality&sni=live.vkvideo.ru&fp=firefox&pbk=92eKHEWoCMF3oTqnzbJBoAHK707v4gfE3r1TM2GZmmA&sid=9410f198&type=xhttp&path=%2Fdiserdy&mode=auto&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&encryption=none#Бесплатный VPN tg:VLESSFORU 🇸🇨",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇹🇷",
+   "link": "vless://ae9dc139-1208-4c31-a029-855f4c0ed296@c3o8-ru.cdnpro.surf:8443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xmux%22%3A%20%7B%22cMaxLifetimeMs%22%3A%200%2C%20%22maxConnections%22%3A%20%221%22%2C%20%22hKeepAlivePeriod%22%3A%2015%2C%20%22hMaxRequestTimes%22%3A%20%22600-900%22%2C%20%22hMaxReusableSecs%22%3A%20%221800-3600%22%7D%2C%20%22xPaddingBytes%22%3A%20%22100-1000%22%2C%20%22scMaxBufferedPosts%22%3A%20100%2C%20%22scMaxEachPostBytes%22%3A%201000000%2C%20%22scMinPostsIntervalMs%22%3A%200%2C%20%22scStreamUpServerSecs%22%3A%20%2230-90%22%7D&fp=ios&mode=auto&path=%2Fapi%2Fupdate&security=tls&sni=c3o8-ru.cdnpro.surf&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇹🇷",
    "protocol": "vless",
    "sub": 1,
-   "latency": 737
+   "latency": 729
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇮🇹",
-   "link": "vless://72727c25-1f7f-48c4-a5a0-03efd4de7643@176.123.162.45:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=nlvinca.verasec.space&fp=firefox&pbk=oGzMFdMoOFVbObkLIK50IuIa_GkUXHsQJM9f5PeH9lE&sid=3879dc60b51e5b8c#Бесплатный VPN tg:VLESSFORU 🇮🇹",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "link": "vless://5788c099-b46c-470b-b984-11a31a67ac64@lake.gaznw.my:443?encryption=none&flow=xtls-rprx-vision&fp=qq&headerType=none&pbk=o-r78pJoatRHP5RGYhjxbhm-33lQWuf2jjlEs1L8sjQ&security=reality&sid=9987250e5611c0d2&sni=lake.gaznw.my&type=tcp#Бесплатный VPN tg:VLESSFORU 🇱🇻",
    "protocol": "vless",
    "sub": 1,
-   "latency": 742
+   "latency": 733
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:2087?type=raw&security=reality&flow=xtls-rprx-vision&sni=tse1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://8bbd1025-182e-4aa5-a745-6b8911ed4394@31.76.230.209:2089?security=reality&sni=ru1.olympicvpn.online&fp=qq&pbk=CbxlLYUkWJaCDVLdt4m3JnAxdT2FBB_H6KsYBt9dFFU&sid=daccd5e0a5043f3e&type=xhttp&path=%2Fxhttp&mode=auto#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 734
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://d3f69409-2298-4d9f-adf1-c90812f0bffa@b2f3fet.tr2.safetunn.shop:443?encryption=none&security=reality&sni=b2f3fet.tr2.safetunn.shop&pbk=Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE&sid=246659a22149b0bf&fp=firefox&type=tcp#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 745
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://8bbd1025-182e-4aa5-a745-6b8911ed4394@31.76.230.209:2088?security=reality&sni=ru1.olympicvpn.online&fp=qq&pbk=gI0l4S9nB4ufHHzHGCp42TT-ZovsyphQ2U4ewZeO7Fw&sid=55590104&type=grpc&serviceName=grpc&mode=gun#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 749
+  },
+  {
+   "name": "LTE/5G Все операторы 🇪🇺",
+   "link": "vless://cc3fa73b-9971-4743-8990-d66ab5acf365@188.225.84.213:443?flow=xtls-rprx-vision&security=reality&sni=dzen.ru&fp=firefox&pbk=_TBMQhMakJks8TRGzrAkNdDNmw8YLZ2as68a0je_5zM&sid=4e61dc657dc27e0a#LTE/5G Все операторы 🇪🇺",
    "protocol": "vless",
    "sub": 1,
    "latency": 758
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:8443?type=raw&security=reality&flow=xtls-rprx-vision&sni=tde1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://a0cbcae7-53b0-5972-a140-c896694207c2@191.40.4.89:443?security=reality&sni=de02.nube.mirrorspeed.com&fp=firefox&pbk=kHiXYqKKAc0jEBNFIWDsQQ6KQcERRgXh5sbnVzoGlUs&sid=6fc40306e98dd78f#Бесплатный VPN tg:VLESSFORU 🇩🇪",
    "protocol": "vless",
    "sub": 1,
    "latency": 759
-  },
-  {
-   "name": "LTE/5G Все операторы 🇪🇺",
-   "link": "vless://1b156d72-7fdf-001e-94fa-a1c89624d845@188.225.77.179:54002?flow=xtls-rprx-vision&security=reality&sni=lk.injlab.org&fp=firefox&pbk=1WWCm1gHVrghowSVLWlBq_ofcJThgEYUclB1oR22bBg&sid=3190c903#LTE/5G Все операторы 🇪🇺",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 777
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "link": "vless://63752397-93b6-4508-960e-d02af372e220@ee-tcp.h1.vpnprime.ru:443?encryption=none&fp=&pbk=ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI&security=reality&sid=e8295d03424ff37a&sni=4d4f0et.ee5.safetunn.shop&type=tcp#Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 779
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://72727c25-1f7f-48c4-a5a0-03efd4de7643@176.108.247.141:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=oGzMFdMoOFVbObkLIK50IuIa_GkUXHsQJM9f5PeH9lE&security=reality&sid=3879dc60b51e5b8c&sni=nlvinca.verasec.space&type=tcp#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 794
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?type=tcp&security=tls&fp=firefox&sni=t21.emnode.top#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "trojan",
-   "sub": 1,
-   "latency": 801
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?type=xhttp&security=tls&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&sni=ru-nltw1.wemakecode.ru&fp=chrome#Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 812
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇹🇷",
-   "link": "vless://4e72fa59-c7ba-4616-bd4a-8699f113d52b@45.141.76.7:9443?type=raw&security=reality&flow=xtls-rprx-vision&sni=tde1.hat.onl&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&sid=ce680883ad484149#Бесплатный VPN tg:VLESSFORU 🇹🇷",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 828
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "link": "vless://96544c2f-2199-4cf2-bffc-df7e0105051e@212.193.162.88:4443?flow=xtls-rprx-vision&security=reality&sni=dzen.ru&fp=firefox&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&sid=c9feee60#Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 829
-  },
-  {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "link": "vless://96544c2f-2199-4cf2-bffc-df7e0105051e@212.193.162.88:8445?encryption=none&fp=firefox&mode=auto&path=%2Fapi%2Fv3%2Ffeed&pbk=n6_DOqb7eFbKW-fCiy4slU072LLdyF710Xgm2c0ioT8&security=reality&sid=c9feee60&sni=dzen.ru&spx=%2F&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "protocol": "vless",
-   "sub": 1,
-   "latency": 837
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "link": "vless://9be16b8a-41c9-4c85-b317-74410633a06a@91.107.122.74:13919?type=xhttp&security=reality&encryption=none&sni=live.vkvideo.ru&fp=firefox&pbk=FPTo02FgWc1qSzWTqPFEdOS9A9NN9ps6KttGvu5YcgI&sid=acbbf43494088ac2&path=%2F&mode=auto&extra=%7B%22mode%22%3A#Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "protocol": "vless",
    "sub": 1,
-   "latency": 840
+   "latency": 768
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://930c3311-0346-43f7-8066-74f91526827c@194.55.235.144:443?flow=xtls-rprx-vision&security=reality&sni=sw.onyxsecure.site&fp=firefox&pbk=MYxV7cdtg4kNeN1WMwpeBPdALacbDz-05cuwEHR1fy4&sid=68d6ad137f45ac07#Бесплатный VPN tg:VLESSFORU 🇸🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 840
+   "latency": 777
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "link": "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@smart-api02.burevestnik.io:443?security=reality&type=tcp&sni=smart-api02.burevestnik.io&fp=firefox&flow=xtls-rprx-vision&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&encryption=none#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://06154ec0-a2bb-4b34-b32f-5c505f96a06f@185.42.14.206:443?security=reality&sni=rezzkost.neurixai.app&fp=firefox&pbk=lnTsekdPSCfhhKZRXu4lh8aIS9x0Tt_dUK_hj5OKR0I&sid=e87682c587de757d&type=xhttp&path=%2Fassets%2Fstream&mode=auto#Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "protocol": "vless",
    "sub": 1,
-   "latency": 872
+   "latency": 778
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "link": "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api02.burevestnik.io&type=raw#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "link": "vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@62.109.17.139:9448?security=reality&sni=c.webcraft-lab.org&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f&fp=ios#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
-   "latency": 877
+   "latency": 778
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇺",
-   "link": "vless://286f916f-684b-4308-8550-7f53634b6e53@178.170.197.156:443?encryption=none&security=tls&sni=spetsmashlo.online&fp=firefox&type=ws&path=/media/stream/App9iDhytmdg#Бесплатный VPN tg:VLESSFORU 🇷🇺",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "link": "vless://c192fe07-2ff9-466f-8932-88bafd5c5598@109.69.17.23:2052?flow=xtls-rprx-vision&security=reality&sni=fr3.corgi-community.com&fp=firefox&pbk=m0OaiFkHnME2gUgVPxeyfzi4cufMpAhV9bPq2FzxNU0&sid=b7cf008eae103b7f#Бесплатный VPN tg:VLESSFORU 🇫🇷",
    "protocol": "vless",
    "sub": 1,
-   "latency": 886
+   "latency": 789
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
-   "link": "vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9447?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=tcp#Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@185.105.109.101:443?flow=xtls-rprx-vision&security=reality&sni=unlockvpn.online&fp=firefox&pbk=suhgTnyWOL9WBmygEE8IjD1ws7x49kS_sY2HeSN3-CA&sid=39c7ee8fd192c47d#Бесплатный VPN tg:VLESSFORU 🇳🇱",
    "protocol": "vless",
    "sub": 1,
-   "latency": 888
+   "latency": 793
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&sni=t29.emnode.top#Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "protocol": "trojan",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇺🇿",
+   "link": "vless://ae9dc139-1208-4c31-a029-855f4c0ed296@185s-ru.cdnpro.surf:443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22xmux%22%3A&fp=ios&mode=auto&path=%2Fapi%2Fupdate&security=tls&sni=185s-ru.cdnpro.surf&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇺🇿",
+   "protocol": "vless",
    "sub": 1,
-   "latency": 900
+   "latency": 795
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "link": "vless://c192fe07-2ff9-466f-8932-88bafd5c5598@in9.corgicached.com:2052?flow=xtls-rprx-vision&fp=firefox&pbk=m0OaiFkHnME2gUgVPxeyfzi4cufMpAhV9bPq2FzxNU0&security=reality&sid=b7cf008eae103b7f&sni=fr3.corgi-community.com&type=raw#Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 797
   },
   {
    "name": "LTE/5G Все операторы 🇪🇺",
    "link": "vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&encryption=none#LTE/5G Все операторы 🇪🇺",
    "protocol": "vless",
    "sub": 1,
-   "latency": 902
+   "latency": 808
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
-   "link": "vless://e619af60-043e-4636-878e-0add35e36791@212.193.162.88:9449?encryption=none&fp=firefox&mode=auto&path=%2Fapi%2Fv3%2Flv&pbk=FQHucknbcDZArmJcsWHS8FEeVxooGL2jCRgf1yYK-ik&security=reality&sid=7062de7476118c96&sni=dzen.ru&spx=%2F&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-f9q8w7h-0qw9ef8.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=img-f9q8w7h-0qw9ef8.datahubfiles.com&fp=firefox&pbk=DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc&sid=538a4190e54e8b5f&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇪🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 918
+   "latency": 811
   },
   {
-   "name": "LTE/5G Все операторы 🇪🇺",
-   "link": "vless://14185c26-c66d-450b-ac76-8718af263464@37.139.42.179:443?security=tls&sni=vivozim.vyvoz-musora.cc&alpn=http%2F1.1&fp=edge&type=ws&path=%2Fe8ws#LTE/5G Все операторы 🇪🇺",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://1cc0ca22-e238-4122-9677-e7cca445141a@37.151.89.25:443?flow=xtls-rprx-vision&security=reality&sni=kaz.nelketer.app&fp=firefox&pbk=NI2B0PORMr-o0Bl5-ZI-iWu9gvym0un_qOJXYA1RGww&sid=b2a6e3d42f05c3d1#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 926
+   "latency": 820
   },
   {
-   "name": "LTE/5G Все операторы 🇪🇺",
-   "link": "vless://ae3d695f-1d92-42f1-a03b-405057076953@95.129.236.28:443?security=tls&sni=game.pc-club.app&alpn=http%2F1.1&fp=firefox&type=ws&host=game.pc-club.app&path=%2Fgateway%2Fv1%2Fws%2F74c4d5e82a8e50ccf09fc628c17dc9be#LTE/5G Все операторы 🇪🇺",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.133:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=smart-api02.burevestnik.io&security=reality&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&sid=#Бесплатный VPN tg:VLESSFORU 🇬🇧",
    "protocol": "vless",
    "sub": 1,
-   "latency": 952
+   "latency": 820
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "link": "vless://5efabea4-f6d4-91fd-b8f0-17e004c89c60@proxy999.alwaysdata.net:443?path=/node/5efabea4&security=tls&encryption=none&insecure=0&host=proxy999.alwaysdata.net&fp=chrome&type=ws&allowInsecure=0&sni=proxy999.alwaysdata.net#Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "link": "vless://2f41268c-bbfd-42bf-9888-a591d08c6638@94.183.170.199:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api.b00b1.static-pulse.uk&pbk=2zlxDexIJMc3vHGkQPMZ6v1fCH9mFRINMlV0o1_Y9nU&sid=558cc4bd033ec30b&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇪🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1008
+   "latency": 821
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "link": "vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20129?encryption=none&flow=xtls-rprx-vision&pbk=UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8&security=reality&sid=0c68c075fb4afb06&sni=betmenvpn.store&type=tcp&fp=safari#Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "link": "vless://851608cf-695a-000a-856c-9459172a3798@cloud.somoni-network.work:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4&sni=cloud.somoni-network.work&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22delays%22%3A%5B%220%22%5D%2C%22lengths%22%3A%5B%2210-20%22%5D%2C%22packets%22%3A%22tlshello%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D#Бесплатный VPN tg:VLESSFORU 🇨🇭",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1032
+   "latency": 822
   },
   {
-   "name": "🇸🇬 Сингапур — Сингапур",
-   "link": "vless://dda82e57-02c8-4d0b-9c6c-c2945e5509e5@kr.kefenhuimin.com:9001?security=reality&type=tcp&sni=www.apple.com&fp=chrome&sid=458ff70ea97eeac2&pbk=Ep_RxUq0kSY2xhXtVRHJNQPgl3V_T4UGhTzOYXVPQEk&encryption=none#🇸🇬 Сингапур — Сингапур",
+   "name": "🇺🇸 США — Secaucus",
+   "link": "vless://ce519fe7-8b39-45bf-b696-329fd74870b8@18571ex.us14.hopnode.icu:443?encryption=none&fp=firefox&mode=auto&path=%2F013f4e42e8a3&pbk=MvPBMdEqjWt8xrtiBKiVRHsdviPx9aBQKg4gXN3Haw0&security=reality&sid=cf7f0ad2e222f3f7&sni=18571ex.us14.hopnode.icu&type=xhttp#🇺🇸 США — Secaucus",
    "protocol": "vless",
    "sub": 3,
-   "latency": 1033
+   "latency": 826
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://4895b729-d478-495c-b405-fdeecce34a2c@80.247.206.204:443?flow=xtls-rprx-vision&security=reality&sni=kistina.bunt4rsk1.homes&fp=firefox&pbk=AQvd3i3V4g-Im7Oaq4xKGxWszTSXZLgsPPtiIlN_kRk&sid=01a71fb3926ba422#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 827
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@135.136.190.158:443?flow=xtls-rprx-vision&security=reality&sni=img-f9q8w7h-0qw9ef8.datahubfiles.com&fp=firefox&pbk=DRl1xoiklTtkIqb--rx3PUJSmQTOUkS7idY7uF02XVc&sid=538a4190e54e8b5f#Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 833
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇹",
+   "link": "vless://f2075382-3d59-4f91-8e39-4f4b182a59f1@2.59.41.13:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=GTs5SqGVY18UFwYdGP6tfzMh_7zDxoo-LVC9N8zm724&security=reality&sid=f44a07a43bc60e07&sni=ru3.rupanel.top&type=tcp#Бесплатный VPN tg:VLESSFORU 🇵🇹",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 840
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@5.180.54.159:44444?flow=xtls-rprx-vision&security=reality&sni=kaz01.stillgrid.net&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&sid=54e6b22bb76580ce#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 846
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:443?flow=xtls-rprx-vision&security=reality&sni=unlockvpn.online&fp=firefox&pbk=LATjlYyKfG7X-N5n8Bjm9cyb8Vge42zftyVO73wh1mA&sid=7d4cebe9427c5416#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 847
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇨",
+   "link": "vless://00c68fd3-1cb9-49f6-9804-e729e53a52ee@9eef1ft.lt6.hopnode.icu:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=9eef1ft.lt6.hopnode.icu&pbk=IIelZMS1p0xdUta52SP3oIscB9Q3rdAoVmbtLauLH1E&sid=d5b1487c3e968ea6&fp=firefox&type=tcp#Бесплатный VPN tg:VLESSFORU 🇸🇨",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 853
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "link": "vless://fcf6d83c-e8a0-4afa-ac4a-0e2109f7f241@b.webcraft-lab.org:9447?security=reality&type=raw&path=&host=b.webcraft-lab.org&sni=b.webcraft-lab.org&fp=firefox&pbk=uVwRV31gpiGSl0EpHof_vtK8HW0I2K6Cd_DTBDfjrGQ&sid=cd02457b7409923f#Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 856
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://b19c62cc-f2c2-4895-aee1-978a0f58f8c8@170.114.52.2:443?path=%2F&security=tls&encryption=none&insecure=0&host=matrix.phonicsindia.mobi&fp=chrome&type=ws&allowInsecure=0&sni=matrix.phonicsindia.mobi#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://2ff1811e-b948-43c4-8f43-2f0f004ced75@104.192.82.19:443?flow=xtls-rprx-vision&security=reality&sni=www.17173.com&fp=firefox&pbk=k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M&sid=664f6c2dcbea3b3d#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1085
+   "latency": 861
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@kaz01.stillgrid.net:44444?encryption=none&flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&security=reality&sid=54e6b22bb76580ce&sni=kaz01.stillgrid.net&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 873
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@faunabali.cc:8443?encryption=none&fp=firefox&mode=multi&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&serviceName=cdnsyncv2&sni=faunabali.cc&type=grpc#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 874
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@147.45.213.191:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y&security=reality&sid=db45c4b584b4c3d8&sni=folio245.illustrates.help&spx=%2F&type=tcp#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 884
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "link": "vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?type=xhttp&security=reality&path=/405a9161442e&sni=878a3bx.pl17.hopnode.icu&pbk=_NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U&sid=5f848932f8ec5dcd#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1117
+   "latency": 894
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
-   "link": "vless://f7b106e5-16d8-43e7-99c4-1a36f53a67dd@reserve1.maxleshax.icu:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=7oPnia729NPAaYRQ8fLurBrprd9JM9hzg3QqTuhMrTk&security=reality&sid=e033df8cbb573cc3&sni=ee1774.maxleshax.icu&type=tcp#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "name": "tg:VLESSFORU 🇬🇧",
+   "link": "vless://3e58f3a5-aac5-44a9-8187-ef13de47d5e7@217.199.252.41:443?encryption=none&flow=xtls-rprx-vision&pbk=uhcRwQcGh05zciiwy1ztguXPDYpoulyjTlq3zlJbE0Y&security=reality&sid=db45c4b584b4c3d8&sni=folio245.illustrates.help&spx=%2F&type=tcp&fp=firefox#tg:VLESSFORU 🇬🇧",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1132
+   "latency": 901
+  },
+  {
+   "name": "🇹🇷 Турция — Стамбул 3",
+   "link": "vless://b5fa8497-0473-44e0-b85c-30e3151ba72a@trtn.fusetea.ir:4545?encryption=none&type=xhttp&security=reality&path=%2F&mode=auto&sni=www.aparat.com&fp=chrome&pbk=NzBAI3nli7Fb9FwociYTkMlpSF9uWaB2IbtI5glHMDM&sid=1d1307693a8f18f9#🇹🇷 Турция — Стамбул 3",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 989
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "link": "vless://851608cf-695a-000a-856c-9459172a3798@176.108.255.190:443?flow=xtls-rprx-vision&security=reality&sni=cloud.somoni-network.work&fp=firefox&pbk=F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇨🇭",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 996
+  },
+  {
+   "name": "tg:VLESSFORU 🇩🇪 ⚡",
+   "link": "vless://f0c92f6b-7531-4d30-9af5-a663a4936ee9@195.62.48.51:443?security=reality&sni=dl-cdn.alpinelinux.org&fp=firefox&pbk=wfp4jyEksrozyS739zqIsNXySoqeEVtaQlVmeNeLp28#tg:VLESSFORU 🇩🇪 ⚡",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1003
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇺🇸",
-   "link": "vless://db8494dd-389e-4bda-985a-14f79ccabe79@147.45.48.4:8457?security=reality&flow=xtls-rprx-vision&fp=qq&pbk=U_YTB9NDjCJgw3-JCxDh69zVDs0yHwogQ7Fj746NxFw&sni=browser.yandex.com&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇺🇸",
+   "link": "vless://51347a1c-57e3-44b6-932a-e6553a0b2d7c@87.239.104.176:13443?flow=xtls-rprx-vision&security=reality&sni=87.239.104.176&fp=firefox&pbk=ESA_22JlFbpn_O5KNfnBypvcm73ZXpIj7wCqt2f86Fg&sid=9a352ffdf73da293#Бесплатный VPN tg:VLESSFORU 🇺🇸",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1219
+   "latency": 1009
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
-   "link": "vless://156e8a8c-4641-4b2b-bd6f-dc3f3614922d@31.77.6.99:2096?type=xhttp&security=reality&fp=firefox&pbk=w4NRpukqo9NoVX77GJUzNQ5ZRKTZQcT4-0XQ8F_aqT4&sid=92487f5620fb54&sni=meadowlaneatelier.com&path=%2Fapi%2Fv2&mode=packet-up&encryption=none#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇮🇳",
+   "link": "vless://5788c099-b46c-470b-b984-11a31a67ac64@168.113.143.89:443?encryption=none&flow=xtls-rprx-vision&fp=ios&pbk=oKG1EhkfIvBM6xLEk7ck51ZbjvUKDR22RNjTJR_7sTU&security=reality&sid=46da9a2868751b85&sni=rowan.gaznw.my&type=raw#Бесплатный VPN tg:VLESSFORU 🇮🇳",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1359
+   "latency": 1010
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
-   "link": "vless://95265479-f2be-4f87-b3e2-e8aea4bc86b3@80.66.79.148:43000?security=reality&encryption=none&pbk=kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=80.66.79.148&sid=07e75086#Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://6472ca0f-b882-49df-ac45-bdacfa967198@185.12.127.129:1443?security=reality&sni=api.filezix.ru&fp=firefox&pbk=p618kL7bIb6wfK2K2X_rQxJAKXT2IsIcxAZPvlkvKlA&sid=f890cf717a#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1534
+   "latency": 1059
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
-   "link": "vless://9e9fed37-5b34-4513-b914-a7ab59676a70@45.11.27.211:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ZR_X9avjVBQPQRoZ8ZuQwrh22h4xVn9elBmp3XURTE0&security=reality&sid=cdaf8ed887a12801&sni=hhcdn.ru&type=raw#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@5.180.21.37:44444?flow=xtls-rprx-vision&security=reality&sni=kaz02.stillgrid.net&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&sid=54e6b22bb76580ce#Бесплатный VPN tg:VLESSFORU 🇰🇿",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1749
+   "latency": 1063
   },
   {
-   "name": "LTE/5G Все операторы 🇪🇺",
-   "link": "vless://07de793b-93db-4758-a6a7-ab7796263f9d@87.228.33.86:443?flow=xtls-rprx-vision&security=reality&sni=app.fan-video.study&fp=qq&pbk=oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ&sid=52996439b5474f30#LTE/5G Все операторы 🇪🇺",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://5b21ae28-5efb-49cd-bb98-8b7eb3aa990a@212.193.162.88:3443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=w4rmObA0Pc62o_eRgZ5OvcEYqmnoC1Z8pfxacMH04Xc&security=reality&sid=c8381e1c&sni=translate.yandex.ru&spx=%2F&type=tcp#Бесплатный VPN tg:VLESSFORU 🇸🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1750
+   "latency": 1066
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇷",
-   "link": "vless://3f053e97-3329-459c-bf20-d8c74ca7d03a@95.81.123.150:8443?&security=reality&pbk=oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs&sid=11fabcaec9235f38&fp=firefox&sni=make-academy.ru&type=tcp&headerType=none&host=make-academy.ru&path=%2F#Бесплатный VPN tg:VLESSFORU 🇬🇷",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇦🇹",
+   "link": "vless://e31b930a-6d13-44aa-8694-4402cdd8c060@aus21.enterquality.online:2443?alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=aus21.enterquality.online&type=raw#Бесплатный VPN tg:VLESSFORU 🇦🇹",
    "protocol": "vless",
    "sub": 1,
-   "latency": 1945
+   "latency": 1114
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇬",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-2jf90qw-f8h3q90.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=img-2jf90qw-f8h3q90.datahubfiles.com&fp=firefox&pbk=oON4L2vCXi2ja7Lrki0B3mI25x536hgRkIvVd4t4XSA&sid=550959ce233ca5e3&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇸🇬",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1212
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇬",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@135.136.190.157:443?flow=xtls-rprx-vision&security=reality&sni=img-2jf90qw-f8h3q90.datahubfiles.com&fp=firefox&pbk=oON4L2vCXi2ja7Lrki0B3mI25x536hgRkIvVd4t4XSA&sid=550959ce233ca5e3#Бесплатный VPN tg:VLESSFORU 🇸🇬",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1221
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "link": "vless://696a23e6-12b3-43e6-bdfe-e5c0a9d21242@kaz02.stillgrid.net:44444?encryption=none&flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE&security=reality&sid=54e6b22bb76580ce&sni=kaz02.stillgrid.net&type=tcp#Бесплатный VPN tg:VLESSFORU 🇰🇿",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1277
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇦🇹",
+   "link": "vless://e31b930a-6d13-44aa-8694-4402cdd8c060@167.104.110.22:2443?flow=xtls-rprx-vision&security=tls&sni=aus21.enterquality.online&alpn=h2%2Chttp%2F1.1&fp=firefox#Бесплатный VPN tg:VLESSFORU 🇦🇹",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1297
+  },
+  {
+   "name": "🇫🇷 Франция — Париж",
+   "link": "vless://e923b311-f4be-4e82-88d7-b8c973309e91@mojif.fusetea.ir:1080?mode=packet-up&security=reality&encryption=none&pbk=u3EnhSlPtnsjoA4OQwRa8Pk5mQCnBXHYWSP1bfdjYm8&fp=chrome&type=xhttp&sni=www.aparat.com&sid=a17c76d6a2f35aaf#🇫🇷 Франция — Париж",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 1318
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇩🇪",
-   "link": "vless://f7b106e5-16d8-43e7-99c4-1a36f53a67dd@160.5.219.150:2443?type=xhttp&security=reality&encryption=none&sni=m2.mincreaft.com&fp=firefox&pbk=CyYVfyGKVDNDlRvXNYS_vzzT_DBOqrQllOaPXmNWMgI&sid=0cadd9592aeca56b&path=%2Fconnect%2F30874eced62ede62&mode=auto#Бесплатный VPN tg:VLESSFORU 🇩🇪",
+   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@153.56.228.250:25353?security=reality&encryption=none&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage-finland.peregrine-sub.net&sid=664b92f5168dd1b4#Бесплатный VPN tg:VLESSFORU 🇩🇪",
    "protocol": "vless",
    "sub": 1,
-   "latency": 2050
+   "latency": 1357
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇭🇰",
+   "link": "vless://851608cf-695a-0009-856c-9459172a3798@176.108.248.88:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=F50kBpSzEPB_qLPOTgh2DJqy0fsG1ELdC2Sz13eH5x4&sni=cloud.somoni-network.work#Бесплатный VPN tg:VLESSFORU 🇭🇰",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1381
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "link": "vless://5a65c79c-13b4-41ea-ad5b-6c8b784b3e62@95.142.42.160:8443?flow=xtls-rprx-vision&security=reality&sni=unlockvpn.online&fp=firefox&pbk=LATjlYyKfG7X-N5n8Bjm9cyb8Vge42zftyVO73wh1mA&sid=7d4cebe9427c5416#Бесплатный VPN tg:VLESSFORU 🇳🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1385
   },
   {
    "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "link": "vless://9345b461-15bb-4df7-b838-39131b97c06c@82.24.142.5:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=safrangeti.xinkali.site&fp=firefox&pbk=07ozINpdv0a13dUYNIO-rOcy0K-1ZWIJtE7pG0UQdHs#Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@img-0f9qwhe8-fq093ju.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=img-0f9qwhe8-fq093ju.datahubfiles.com&fp=firefox&pbk=rzOuGKSW_QLdzmfWpEZMipclMGm_H1OCNFFw3xBgnhc&sid=7b6afb306b031c55&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇫🇷",
    "protocol": "vless",
    "sub": 1,
-   "latency": 3928
+   "latency": 1460
   },
   {
-   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇷",
-   "link": "vless://9345b461-15bb-4df7-b838-39131b97c06c@safrangeti.xinkali.site:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&headerType=none&pbk=07ozINpdv0a13dUYNIO-rOcy0K-1ZWIJtE7pG0UQdHs&security=reality&sni=safrangeti.xinkali.site&type=tcp#Бесплатный VPN tg:VLESSFORU 🇫🇷",
+   "name": "Бесплатный VPN tg:VLESSFORU 🇬🇧",
+   "link": "vless://95265479-f2be-4f87-b3e2-e8aea4bc86b3@80.66.79.148:43000?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=kgsvUC98cSoydtIUB4_TCnJDHZtjGNo2HoSonXmfTDA&sid=07e75086&sni=80.66.79.148#Бесплатный VPN tg:VLESSFORU 🇬🇧",
    "protocol": "vless",
    "sub": 1,
-   "latency": 4083
+   "latency": 1536
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@45.8.93.80:443?flow=xtls-rprx-vision&security=reality&sni=st2-sitestorage.msemse.ru&fp=firefox&pbk=IRp5J4564KstKDoI5KET9R_W9FZmobaW2wn4koEgJW4&sid=6f436f54dd74608f&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1574
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇴",
+   "link": "vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@in9.corgicached.com:2095?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&sid=ee0a56b36e7012c1&sni=ro1.corgi-community.com#Бесплатный VPN tg:VLESSFORU 🇷🇴",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1686
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@188.255.236.64:443?flow=xtls-rprx-vision&security=reality&sni=escloud.msemse.ru&fp=firefox&pbk=Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg&sid=1ef6fb49&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1813
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@188.255.236.75:443?flow=xtls-rprx-vision&security=reality&sni=escloud.msemse.ru&fp=firefox&pbk=Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg&sid=1ef6fb49&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇪🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 1818
+  },
+  {
+   "name": "🇪🇪 Эстония — Таллин 2",
+   "link": "vless://06285b43-b428-4512-9e49-715154406d4a@escloud.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Ec86IJ-TrJgOkDVbyF-z2Ikm691xqWb3Nsze1kH8DQg&security=reality&sid=1ef6fb49&sni=escloud.msemse.ru&type=tcp#🇪🇪 Эстония — Таллин 2",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 1915
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@213.109.106.170:4443?type=xhttp&security=reality&fp=firefox&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&sni=faunabali.cc&path=/api/v2/sync&mode=stream-one#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 2022
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇴",
+   "link": "vless://ebaf39ae-45e8-445e-ac5e-c563792486f8@109.69.17.23:2095?flow=xtls-rprx-vision&security=reality&sni=ro1.corgi-community.com&fp=firefox&pbk=5BNeFgWttb0E-m_GyTLlzhs_m9dG4mcHO4AkIH-siAY&sid=ee0a56b36e7012c1&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇷🇴",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 2095
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "link": "vless://106a7dd1-8701-4016-82fb-eb75226390ff@faunabali.cc:4443?encryption=none&fp=firefox&mode=stream-one&path=%2Fapi%2Fv2%2Fsync&pbk=22mH2kO_6Q43slZjf-njD9TMv9xeYMA1P28PzEtqOWo&security=reality&sni=faunabali.cc&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇵🇱",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 2641
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.165:25353?security=reality&type=tcp&packetEncoding=xudp&sni=storage-finland.peregrine-sub.net&fp=firefox&flow=xtls-rprx-vision&sid=664b92f5168dd1b4&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&encryption=none#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 3078
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.164:25353?flow=xtls-rprx-vision&security=reality&sni=storage-finland.peregrine-sub.net&fp=firefox&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&packetEncoding=xudp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 3084
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "link": "vless://a8dffcbf-d83e-4711-8694-3a865c39704f@185.135.86.18:8448?fp=chrome&mode=stream-one&path=%2Fstatic%2Fapp%2Fv3&pbk=vhTlmSHLi7hjxkPkCAPcjRznw360gDEQzoZAXNRMGgQ&security=reality&sid=0777cc615cfb5d0a&sni=ozon.ru&type=xhttp#Бесплатный VPN tg:VLESSFORU 🇱🇻",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 3103
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "link": "vless://53a44f0c-a480-4042-802c-92e796ed77c9@196.196.204.138:25353?flow=xtls-rprx-vision&security=reality&sni=storage-finland.peregrine-sub.net&fp=chrome&pbk=lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY&sid=664b92f5168dd1b4&encryption=none&type=tcp#Бесплатный VPN tg:VLESSFORU 🇫🇮",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 3116
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇨🇦",
+   "link": "vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#Бесплатный VPN tg:VLESSFORU 🇨🇦",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 3136
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇱🇹",
+   "link": "vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@45.15.179.54:443?security=reality&type=tcp&packetEncoding=xudp&sni=bdc5a0t.lt4.h1clayd.click&fp=chrome&sid=0b7a02ad3ef5b4e3&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&encryption=none#Бесплатный VPN tg:VLESSFORU 🇱🇹",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 3221
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇷🇺",
+   "link": "vless://45e66283-51ea-4184-8104-bef27b73b989@9a7c6ct.msk5.hopnode.icu:443?security=reality&type=tcp&packetEncoding=xudp&sni=9a7c6ct.msk5.hopnode.icu&fp=chrome&flow=xtls-rprx-vision&sid=2c88f347d4db6b6c&pbk=lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4&encryption=none#Бесплатный VPN tg:VLESSFORU 🇷🇺",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 3832
+  },
+  {
+   "name": "🇷🇺 Россия — Москва",
+   "link": "vless://45e66283-51ea-4184-8104-bef27b73b989@3ac64dg.msk5.hopnode.icu:443?encryption=none&type=grpc&security=reality&serviceName=df15f9ab7ee1&sni=3ac64dg.msk5.hopnode.icu&pbk=4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0&sid=36042356472229fd#🇷🇺 Россия — Москва",
+   "protocol": "vless",
+   "sub": 3,
+   "latency": 3864
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "link": "vless://f2075382-3d59-03e9-8e39-4f4b182a59f1@94.228.120.27:443?encryption=none&flow=xtls-rprx-vision&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22length%22%3A%2210-20%22%2C%22packets%22%3A%22tlshello%22%2C%22interval%22%3A%2210-20%22%7D%7D%5D%2C%22udp%22%3Anull%2C%22quicParams%22%3Anull%7D&fp=firefox&pbk=7Cgg97ISPWUuXd5vEz0tDCmDVqSJ5hlaOwB8T8F6Chg&security=reality&sid=cc1b6561e8c9c8d4&sni=ru8.rupanel.top&type=tcp#Бесплатный VPN tg:VLESSFORU 🇸🇪",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 4458
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "link": "vless://c0e61190-d8be-49e5-ac13-d8b321110774@h8wfq9h89fqwhq8wf9.datahubfiles.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=h8wfq9h89fqwhq8wf9.datahubfiles.com&fp=firefox&pbk=mg2URd06-rc-sNNFMNjJDtihZS8mKWMkEjvBsIw_1hA&sid=496ec87bcb686a66&spx=%2F#Бесплатный VPN tg:VLESSFORU 🇪🇸",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 5597
+  },
+  {
+   "name": "Бесплатный VPN tg:VLESSFORU 🇮🇹",
+   "link": "vless://5788c099-b46c-470b-b984-11a31a67ac64@mxc.mtmajestic.space:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=aHFq0S4UJBSUr5it5_mw4JN4sPG6lnHjdYXsWJVVdXk&security=reality&sni=mxc.mtmajestic.space&type=tcp#Бесплатный VPN tg:VLESSFORU 🇮🇹",
+   "protocol": "vless",
+   "sub": 1,
+   "latency": 6089
   }
  ]
 }
