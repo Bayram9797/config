@@ -6,6 +6,12 @@
       "url": "https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl",
       "enabled": true,
       "priority": 1
+    },
+    {
+      "id": "mwoi",
+      "url": "https://mwoi.verymad.net/s/MWsub-5014763624-a13fb673a7c6aee84c96d6da",
+      "enabled": true,
+      "priority": 2
     }
   ]
 }
