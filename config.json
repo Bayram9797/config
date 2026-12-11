@@ -2,7 +2,7 @@
   "version": 1,
   "subscriptions": [
     {
-      "id": "v21",
+      "id": "v21rkp",
       "url": "https://hub.mos.ru/rkp/sub-roskompozor/raw/main/wl",
       "enabled": true,
       "priority": 1
@@ -18,6 +18,12 @@
       "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
       "enabled": true,
       "priority": 3
+    },
+    {
+      "id": "v17",
+      "url": "https://gist.githubusercontent.com/SlavaKat/2d75a18830db8315ee79d58f5ee62e30/raw/",
+      "enabled": true,
+      "priority": 4
     }
   ]
 }
