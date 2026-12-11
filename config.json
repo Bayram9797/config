@@ -18,12 +18,6 @@
       "url": "https://raw.githubusercontent.com/s0ulcoil/HavenVPN/refs/heads/main/Haven",
       "enabled": true,
       "priority": 3
-    },
-    {
-      "id": "v18",
-      "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/main/alive_full.txt",
-      "enabled": true,
-      "priority": 4
     }
   ]
 }
