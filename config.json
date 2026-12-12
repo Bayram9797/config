@@ -30,6 +30,12 @@
       "url": "https://raw.githubusercontent.com/dangerden41k/vpn-checker/main/white",
       "enabled": true,
       "priority": 5
+    },
+    {
+      "id": "vlessforu",
+      "url": "https://sub.vlessfo.ru/vlessforu/working_configs.txt",
+      "enabled": true,
+      "priority": 6
     }
   ]
 }
