@@ -24,6 +24,12 @@
       "url": "https://gist.githubusercontent.com/SlavaKat/2d75a18830db8315ee79d58f5ee62e30/raw/",
       "enabled": true,
       "priority": 4
+    },
+    {
+      "id": "v24",
+      "url": "https://raw.githubusercontent.com/dangerden41k/vpn-checker/main/white",
+      "enabled": true,
+      "priority": 5
     }
   ]
 }
