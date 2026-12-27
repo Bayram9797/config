@@ -3,7 +3,7 @@
   "subscriptions": [
     {
       "id": "v21rkp",
-      "url": "https://hub.mos.ru/rkp/subs/-/raw/main/all",
+      "url": "https://hub.mos.ru/rkp/subs/-/raw/main/wl",
       "enabled": true,
       "priority": 1
     },
